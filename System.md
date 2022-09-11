@@ -1,7 +1,7 @@
 ## System.arraycopy(src(), srcPos, dest(), destPos, length)<br>
 Copies an array from the specified source array, beginning at the
 specified position, to the specified position of the destination array.
-<br>
+<br><br>
 @param **src** is the source array.<br>
 @param **srcPos** is the starting position in the source array.<br>
 @param **dest** is the destination array.<br>
