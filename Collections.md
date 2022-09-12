@@ -59,8 +59,8 @@ student1.lastName = "Siatras"
 students->Add(student1) ' Add student1 to students ArrayList
 
 Dim student2 As student
-student2.firstName = "James"
-student2.lastName = "Gosling"
+student2.firstName = "Elon"
+student2.lastName = "Musk"
 students->Add(student2) ' Add student2 to students ArrayList
 
 print "Students ArrayList contains " & students->size() & " elements"
