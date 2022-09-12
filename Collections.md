@@ -8,27 +8,28 @@ To use other **Non Standard FreeBasic types**, you must call the DefineArrayList
 
 ### Example with FreeBasic Standard Types
 ```
-' In this example we will create an ArrayList that holds String.
-' String is a FreeBasic Standard Type variable
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
 
-Dim myList as ArrayList_String
+' In this example we will create an ArrayList that holds String.
+' String is a FreeBasic Standard Type variable
+Dim myList As ArrayList_String Ptr
+myList = new ArrayList_String()
 
-myList.add("Hello")
-myList.add("World!")
-myList.add("This")
-myList.add("is")
-myList.add("an")
-myList.add("ArrayList")
-myList.add("for")
-myList.add("FreeBasic")
+myList->add("Hello")
+myList->add("World!")
+myList->add("This")
+myList->add("is")
+myList->add("an")
+myList->add("ArrayList")
+myList->add("for")
+myList->add("FreeBasic")
 
-print "Arraylist contains " & myList.size() & " elements"
+print "Arraylist contains " & myList->size() & " elements"
 print ""
 
-for i as Integer = 0 to myList.size()-1
-	print "Element " & i &" = " & myList.get(i)
+for i as Integer = 0 to myList->size()-1
+	print "Element " & i &" = " & myList->get(i)
 next i
 ```
 
