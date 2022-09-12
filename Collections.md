@@ -63,7 +63,7 @@ student2.firstName = "James"
 student2.lastName = "Gosling"
 students->Add(student2) ' Add student2 to students ArrayList
 
-print "Students List contains " & students->size() & " elements"
+print "Students ArrayList contains " & students->size() & " elements"
 print ""
 
 print "Students: "
