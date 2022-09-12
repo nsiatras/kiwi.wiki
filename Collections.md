@@ -50,7 +50,7 @@ End Type
 ' Define a new ArrayList type that hold's student
 DefineArrayList(student)
 
-' Initialize a new ArrayList to hold the student
+' Initialize a new ArrayList to hold students
 Dim students As ArrayList_Student Ptr = new ArrayList_Student()
 
 Dim student1 As student
