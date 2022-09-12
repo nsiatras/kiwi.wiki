@@ -41,11 +41,7 @@ Delete myStringArrayList
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
 
-' In this example we will create an ArrayList that holds "Student" objects
-'----------------------------------------------------------------------
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\util\ArrayList.bi"
-
+' In this example we will create an ArrayList that holds Students
 Type student
 	firstName as String
 	lastName As String
@@ -66,11 +62,6 @@ Dim student2 As student
 student2.firstName = "James"
 student2.lastName = "Gosling"
 students->Add(student2) ' Add student2 to students ArrayList
-
-Dim student3 As student
-student3.firstName = "Elon "
-student3.lastName = "Must"
-students->Add(student3) ' Add student3 to students ArrayList
 
 print "Students List contains " & students->size() & " elements"
 print ""
