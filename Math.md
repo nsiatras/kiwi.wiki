@@ -1,4 +1,4 @@
-## Math.Random
+## Math.random()
 Returns a double value with a positive sign, greater than or equal to 0 and less than 1.
 
 **Example Code:**
