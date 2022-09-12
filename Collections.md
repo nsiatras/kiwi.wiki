@@ -6,6 +6,16 @@ ArrayList can hold elements of FreeBasic standard types ([Byte](https://document
 <br><br>
 To use other **Non Standard FreeBasic types**, you must call the DefineArrayList macro before you initialize an array of that type. Read the second example on this page to learn more.
 
+## ArrayList Methods
+* ArrayList.**add**(byref e as list_type) - Appends the specified element to the end of this list. 
+* ArrayList.**remove**(byval index as Integer) - Removes the element at the specified position in this list and returns it
+* ArrayList.**set**(byval index as integer, byref element as list_type) - Replaces the element at the specified position in this list with
+the specified element and returns the element previously 
+at the specified position.
+* ArrayList.**size()** - Returns the number of elements in this ArrayList.
+* ArrayList.**isEmtpty()** - Returns true if this ArrayList contains no elements.
+* ArrayList.**removeAll()** - Removes all of the elements from this ArrayList. The ArrayList will be empty after this call returns.
+
 ### Example with FreeBasic Standard Types
 ```
 #include once "kiwi\lang\System.bi"
