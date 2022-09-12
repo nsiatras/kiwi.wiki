@@ -8,6 +8,8 @@ To use other **Non Standard FreeBasic types**, you must call the DefineArrayList
 
 ### Example with FreeBasic Standard Types
 ```
+' In this example we will create an ArrayList that holds String.
+' String is a FreeBasic Standard Type variable
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
 
@@ -35,6 +37,8 @@ next i
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
 
+' In this example we will create an ArrayList that holds Student.
+' Student is an object 
 '----------------------------------------------------------------------
 '----------------------------------------------------------------------
 ' Create a Student object
