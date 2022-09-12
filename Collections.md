@@ -32,7 +32,7 @@ for i as Integer = 0 to myStringArrayList->size()-1
 next i
 
 ' In case you do not need myStringArrayList then
-' you can use Delete to remove it from memory
+' you can use "Delete" to remove it from memory
 Delete myStringArrayList
 ```
 
