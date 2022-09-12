@@ -1,3 +1,20 @@
+## Math.max(a,b)
+Returns the greater of two values. Values can be [Byte](https://documentation.help/FreeBASIC/KeyPgByte.html), [UByte](https://documentation.help/FreeBASIC/KeyPgUbyte.html), [Short](https://documentation.help/FreeBASIC/KeyPgShort.html), [UShort](https://documentation.help/FreeBASIC/KeyPgUshort.html), [Long](https://documentation.help/FreeBASIC/KeyPgLong.html), [Ulong](https://documentation.help/FreeBASIC/KeyPgUlong.html), [Integer](https://documentation.help/FreeBASIC/KeyPgInteger.html), [UInteger](https://documentation.help/FreeBASIC/KeyPgUinteger.html), [LongInt](https://documentation.help/FreeBASIC/KeyPgLongint.html), [ULongInt](https://documentation.help/FreeBASIC/KeyPgUlongint.html), [Single](https://documentation.help/FreeBASIC/KeyPgSingle.html) and [Double](https://documentation.help/FreeBASIC/KeyPgDouble.html)
+
+**Example Code:**
+```
+#include once "kiwi\lang\System.bi"
+#include once "kiwi\lang\Math.bi"
+
+Dim a as Double, b as Double
+a = 3.14
+b = 7.77
+
+print Math.max(a,b)
+
+```
+
+
 ## Math.random()
 Returns a double value with a positive sign, greater than or equal to 0 and less than 1.
 
