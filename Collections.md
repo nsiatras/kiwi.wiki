@@ -6,7 +6,7 @@ ArrayList can hold elements of FreeBasic standard types ([Byte](https://document
 <br><br>
 To use other **Non Standard FreeBasic types**, you must call the DefineArrayList macro before you initialize an array of that type. Read the second example on this page to learn more.
 
-**Example with FreeBasic Standard Types**
+### Example with FreeBasic Standard Types
 ```
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
@@ -30,7 +30,7 @@ for i as Integer = 0 to myList.size()-1
 next i
 ```
 
-**Example with Non Standard Types**
+### Example with Non Standard Types
 ```
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
