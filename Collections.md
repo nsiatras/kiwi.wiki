@@ -29,4 +29,61 @@ next i
 ```
 
 **Example with Non Standard Type**
+```
+#include once "kiwi\lang\System.bi"
+#include once "kiwi\util\ArrayList.bi"
 
+'----------------------------------------------------------------------
+'----------------------------------------------------------------------
+' Create a Student object
+type Student extends object
+
+	public:
+		declare constructor()
+		declare constructor(firstName as String, lastName as String)
+		declare function getFirstName() as String
+		declare function getLastName() as String
+	
+	protected:
+		fFirstName as String
+		fLastName as String
+end type
+
+constructor Student()
+
+end constructor
+
+constructor Student(firstName as String, lastName as String)
+	this.fFirstName = firstName
+	this.fLastName = lastName
+end constructor
+
+function Student.getFirstName() as String
+	return this.fFirstName
+end function
+
+function Student.getLastName() as String
+	return this.fLastName
+end function
+'----------------------------------------------------------------------
+'----------------------------------------------------------------------
+
+' Define a new ArrayList type for our Application
+DefineArrayList(Student)
+
+' Initialize a new ArrayList_Student 
+Dim studentsList as ArrayList_Student 
+
+' Initialize students
+Dim student1 as Student = Student("Nikos","Siatras")
+Dim student2 as Student = Student("James","Gosling")
+Dim student3 as Student = Student("Elon ","Musk")
+
+' Add Students to our ArrayList (studentsList) 
+studentsList.add(student1)
+studentsList.add(student2)
+studentsList.add(student3)
+
+' Print a Student from the ArrayList
+print "Student #1 is " & studentsList.get(0).getFirstName() & " " & studentsList.get(0).getLastName()
+```
