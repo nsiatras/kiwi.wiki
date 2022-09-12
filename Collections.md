@@ -41,11 +41,8 @@ Delete myStringArrayList
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
 
-' In this example we will create an ArrayList that holds Student.
-' Student is an object 
+' In this example we will create an ArrayList that holds "Student" objects
 '----------------------------------------------------------------------
-'----------------------------------------------------------------------
-' Create a Student object
 type Student extends object
 
 	public:
@@ -76,13 +73,12 @@ function Student.getLastName() as String
 	return this.fLastName
 end function
 '----------------------------------------------------------------------
-'----------------------------------------------------------------------
 
 ' Define a new ArrayList type for our Application
 DefineArrayList(Student)
 
 ' Initialize a new ArrayList_Student 
-Dim studentsList as ArrayList_Student 
+Dim studentsList as ArrayList_Student Ptr = new ArrayList_Student()
 
 ' Initialize students
 Dim student1 as Student = Student("Nikos","Siatras")
@@ -90,10 +86,10 @@ Dim student2 as Student = Student("James","Gosling")
 Dim student3 as Student = Student("Elon ","Musk")
 
 ' Add Students to our ArrayList (studentsList) 
-studentsList.add(student1)
-studentsList.add(student2)
-studentsList.add(student3)
+studentsList->add(student1)
+studentsList->add(student2)
+studentsList->add(student3)
 
 ' Print a Student from the ArrayList
-print "Student #1 is " & studentsList.get(0).getFirstName() & " " & studentsList.get(0).getLastName()
+print "Student #1 is " & studentsList->get(0).getFirstName() & " " & studentsList->get(0).getLastName()
 ```
