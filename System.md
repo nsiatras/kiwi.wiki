@@ -39,7 +39,7 @@ print System.currentTimeSeconds
 
 ## System.lineSeparator
 Returns the system-dependent line separator string.
-On UNIX systems, it returns "\n" on Microsoft Windows systems it returns "\r\n".
+On UNIX systems, it returns "\n" on<br>Microsoft Windows systems it returns "\r\n".
 
 **Example Code:**
 ```
