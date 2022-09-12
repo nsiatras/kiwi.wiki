@@ -15,3 +15,26 @@ Dim min as Integer = 200
 Dim max as Integer = 400
 print Math.random() *(max-min+1) + min
 ```
+
+## Math.E
+The Math.E value that is closer than any other to "e", the base of the natural logarithms.
+**Example Code:**
+```
+#include once "kiwi\lang\System.bi"
+#include once "kiwi\lang\Math.bi"
+
+' Prints "e", the base of the natural logarithms
+print Math.E
+```
+
+## Math.PI
+The Math.E value that is closer than any other to "e", the base of the natural logarithms.
+**Example Code:**
+```
+#include once "kiwi\lang\System.bi"
+#include once "kiwi\lang\Math.bi"
+
+' Prints "PI", the ratio of the circumference of a circle to its diameter
+print Math.PI
+```
+
