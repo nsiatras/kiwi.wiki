@@ -1,20 +1,22 @@
 ## ArrayList
 
-The ArrayList class is a resizable array which can be found in the kiwi.util.ArrayList.bi file.<br>
+The ArrayList class is a resizable array which can be found in the **kiwi.util.ArrayList.bi** file.<br>
 
 ArrayList can hold elements of FreeBasic standard types ([Byte](https://documentation.help/FreeBASIC/KeyPgByte.html), [UByte](https://documentation.help/FreeBASIC/KeyPgUbyte.html), [Short](https://documentation.help/FreeBASIC/KeyPgShort.html), [UShort](https://documentation.help/FreeBASIC/KeyPgUshort.html), [Long](https://documentation.help/FreeBASIC/KeyPgLong.html), [Ulong](https://documentation.help/FreeBASIC/KeyPgUlong.html), [Integer](https://documentation.help/FreeBASIC/KeyPgInteger.html), [UInteger](https://documentation.help/FreeBASIC/KeyPgUinteger.html), [LongInt](https://documentation.help/FreeBASIC/KeyPgLongint.html), [ULongInt](https://documentation.help/FreeBASIC/KeyPgUlongint.html), [Single](https://documentation.help/FreeBASIC/KeyPgSingle.html), [Double](https://documentation.help/FreeBASIC/KeyPgDouble.html), [Boolean](https://documentation.help/FreeBASIC/KeyPgBoolean.html), [String](https://documentation.help/FreeBASIC/KeyPgString.html)) and [Object](https://documentation.help/FreeBASIC/KeyPgObject.html).
 <br><br>
 To use other **Non Standard FreeBasic types**, you must call the DefineArrayList macro before you initialize an array of that type. Read the second example on this page to learn more.
 
-## ArrayList Methods
-* ArrayList.**add**(byref e as list_type) - Appends the specified element to the end of this list. 
-* ArrayList.**remove**(byval index as Integer) - Removes the element at the specified position in this list and returns it
-* ArrayList.**set**(byval index as integer, byref element as list_type) - Replaces the element at the specified position in this list with
-the specified element and returns the element previously 
-at the specified position.
-* ArrayList.**size()** - Returns the number of elements in this ArrayList.
-* ArrayList.**isEmtpty()** - Returns true if this ArrayList contains no elements.
-* ArrayList.**removeAll()** - Removes all of the elements from this ArrayList. The ArrayList will be empty after this call returns.
+## ArrayList Class Methods
+| Method | Description | 
+| ------------- | ------------- |
+| ArrayList.**add**(byref e as list_type)| Appends the specified element to the end of this list.|
+| ArrayList.**remove**(byval index as Integer)| Removes the element at the specified position in this list and returns it|
+| ArrayList.**set**(byval index as integer, byref element as list_type) | Replaces the element at the specified position in this list with the specified element and returns the element previously at the specified position.|
+| ArrayList.**size**()| Returns the number of elements in this ArrayList.|
+| ArrayList.**isEmtpty**()| Returns true if this ArrayList contains no elements.|
+| ArrayList.**removeAll**()| Removes all of the elements from this ArrayList. The ArrayList will be empty after this call returns.|
+
+
 
 ### Example with FreeBasic Standard Types
 ```
