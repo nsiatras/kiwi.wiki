@@ -43,53 +43,40 @@ Delete myStringArrayList
 
 ' In this example we will create an ArrayList that holds "Student" objects
 '----------------------------------------------------------------------
-type Student extends object
+#include once "kiwi\lang\System.bi"
+#include once "kiwi\util\ArrayList.bi"
 
-	public:
-		declare constructor()
-		declare constructor(firstName as String, lastName as String)
-		declare function getFirstName() as String
-		declare function getLastName() as String
-	
-	protected:
-		fFirstName as String
-		fLastName as String
-end type
+Type student
+	firstName as String
+	lastName As String
+End Type
 
-constructor Student()
+' Define a new ArrayList type that hold's student
+DefineArrayList(student)
 
-end constructor
+' Initialize a new ArrayList to hold the student
+Dim students As ArrayList_Student Ptr = new ArrayList_Student()
 
-constructor Student(firstName as String, lastName as String)
-	this.fFirstName = firstName
-	this.fLastName = lastName
-end constructor
+Dim student1 As student
+student1.firstName = "Nikos"
+student1.lastName = "Siatras"
+students->Add(student1) ' Add student1 to students ArrayList
 
-function Student.getFirstName() as String
-	return this.fFirstName
-end function
+Dim student2 As student
+student2.firstName = "James"
+student2.lastName = "Gosling"
+students->Add(student2) ' Add student2 to students ArrayList
 
-function Student.getLastName() as String
-	return this.fLastName
-end function
-'----------------------------------------------------------------------
+Dim student3 As student
+student3.firstName = "Elon "
+student3.lastName = "Must"
+students->Add(student3) ' Add student3 to students ArrayList
 
-' Define a new ArrayList type for our Application
-DefineArrayList(Student)
+print "Students List contains " & students->size() & " elements"
+print ""
 
-' Initialize a new ArrayList_Student 
-Dim studentsList as ArrayList_Student Ptr = new ArrayList_Student()
-
-' Initialize students
-Dim student1 as Student = Student("Nikos","Siatras")
-Dim student2 as Student = Student("James","Gosling")
-Dim student3 as Student = Student("Elon ","Musk")
-
-' Add Students to our ArrayList (studentsList) 
-studentsList->add(student1)
-studentsList->add(student2)
-studentsList->add(student3)
-
-' Print a Student from the ArrayList
-print "Student #1 is " & studentsList->get(0).getFirstName() & " " & studentsList->get(0).getLastName()
+print "Students: "
+for i as Integer = 0 to students->size()-1
+	print "Student " & i & " = " & students->get(i).firstName &" " & students->get(i).lastName 
+next i
 ```
