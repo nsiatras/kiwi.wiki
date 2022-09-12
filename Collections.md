@@ -13,24 +13,27 @@ To use other **Non Standard FreeBasic types**, you must call the DefineArrayList
 
 ' In this example we will create an ArrayList that holds String.
 ' String is a FreeBasic Standard Type variable
-Dim myList As ArrayList_String Ptr
-myList = new ArrayList_String()
 
-myList->add("Hello")
-myList->add("World!")
-myList->add("This")
-myList->add("is")
-myList->add("an")
-myList->add("ArrayList")
-myList->add("for")
-myList->add("FreeBasic")
+' Initialize a new ArrayList for String elements
+Dim myStringArrayList As ArrayList_String Ptr = new ArrayList_String()
 
-print "Arraylist contains " & myList->size() & " elements"
+' Add Data To myStringArrayList
+myStringArrayList->add("FreeBasic")
+myStringArrayList->add("Basic")
+myStringArrayList->add("Array")
+myStringArrayList->add("List")
+
+print "ArrayList contains " & myStringArrayList->size() & " elements"
 print ""
 
-for i as Integer = 0 to myList->size()-1
-	print "Element " & i &" = " & myList->get(i)
+print "Array List Data:"
+for i as Integer = 0 to myStringArrayList->size()-1
+	print "Element " & i &" = " & myStringArrayList->get(i)
 next i
+
+' In case you do not need myStringArrayList then
+' you can use Delete to remove it from memory
+Delete myStringArrayList
 ```
 
 ### Example with Non Standard Types
