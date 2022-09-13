@@ -109,6 +109,7 @@ next
 | File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
 | File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
 | File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
+| File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
 
 
 
