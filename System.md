@@ -9,7 +9,7 @@ specified position, to the specified position of the destination array.
 @param **length** is the number of array elements to be copied.<br>
 
 **Example Code:**
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 
 Dim src(10) As String 
@@ -31,7 +31,7 @@ Next i
 Returns a date serial containing the system's date and time at execution time.
 
 **Example Code:**
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 
 print System.currentTimeSeconds
@@ -42,7 +42,7 @@ Returns the system-dependent line separator string.
 On UNIX systems, it returns "\n" on<br>Microsoft Windows systems it returns "\r\n".
 
 **Example Code:**
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 print System.lineSeparator
 ```
