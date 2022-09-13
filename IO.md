@@ -36,6 +36,29 @@ else
 end if
 ```
 
+### Delete a File
+```
+#include once "kiwi\lang\System.bi"
+#include once "kiwi\io\File.bi"
+
+Dim result as Boolean = false
+
+' Declare a new file
+Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
+
+' Check if file exists and delete it
+if myFile.exists() then
+	result = myFile.deleteFile()
+end if
+
+if result = true then
+	print "File " & myFile.getPath() & " has been deleted!"
+else
+	print "Unable to delete file " & myFile.getPath()
+end if
+```
+
+
 ## File Class Methods
 
 | Method | Description | 
