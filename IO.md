@@ -15,10 +15,15 @@ print "File exists: " & myFile.exists()
 ```
 
 ## File Class Methods
+
 | Method | Description | 
 | ------------- | ------------- |
-| File.**isFile**()| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
-| File.**isDirectory**()| Returns true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
-| File.**exists**()| Returns true if and only if the file or directory denoted by this abstract pathname exists.|
-| File.**canRead**()| Returns true if the application can read the file denoted by this abstract pathname.|
-| File.**canWrite**()|  Returns true the application can write the file denoted by this abstract pathname.|
+| File.**isFile()**| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
+| File.**isDirectory()**| Returns true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
+| File.**exists()**| Returns true if and only if the file or directory denoted by this abstract pathname exists.|
+| File.**canRead()**| Returns true if the application can read the file denoted by this abstract pathname.|
+| File.**canWrite()**|  Returns true if the application can write the file denoted by this abstract pathname.|
+| File.**createNewFile()**| Atomically creates a new, empty file named by this abstract pathname if and only if a file with this name does not yet exist.|
+| File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
+| File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
+| File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
