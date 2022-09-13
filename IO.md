@@ -13,3 +13,9 @@ Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
 ' Check if file exists and print the result
 print "File exists: " & myFile.exists()
 ```
+
+## File Class Methods
+| Method | Description | 
+| ------------- | ------------- |
+| File.**isFile**()| Return true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
+| File.**isDirectory**()| Return true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
