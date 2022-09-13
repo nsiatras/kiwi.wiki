@@ -14,6 +14,28 @@ Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
 print "File exists: " & myFile.exists()
 ```
 
+## Useful Examples
+### Create a new File
+```
+#include once "kiwi\lang\System.bi"
+#include once "kiwi\io\File.bi"
+
+Dim result as Boolean
+
+' Declare a new file
+Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
+
+' Try creating the file
+result = myFile.createNewFile()
+
+' Check if file has been created
+if result = true then
+	print "File " & myFile.getPath() & " has been created!"
+else
+	print "Unable to create file " & myFile.getPath() & "!"
+end if
+```
+
 ## File Class Methods
 
 | Method | Description | 
@@ -27,3 +49,6 @@ print "File exists: " & myFile.exists()
 | File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
 | File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
 | File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
+
+
+
