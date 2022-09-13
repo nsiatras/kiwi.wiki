@@ -20,7 +20,7 @@ To use other **Non Standard FreeBasic types**, you must call the DefineArrayList
 
 
 ### Example with FreeBasic Standard Types
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
 
@@ -46,7 +46,7 @@ next
 ```
 
 ### Example with Non Standard Types
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\util\ArrayList.bi"
 
