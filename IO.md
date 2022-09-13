@@ -3,7 +3,7 @@
 The File class is an abstract representation of file and directory pathnames.
 
 ### Example on how to declare a File
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\io\File.bi"
 
@@ -16,7 +16,7 @@ print "File exists: " & myFile.exists()
 
 ## Useful Examples
 ### Create a new File
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\io\File.bi"
 
@@ -37,7 +37,7 @@ end if
 ```
 
 ### Delete a File
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\io\File.bi"
 
@@ -59,7 +59,7 @@ end if
 ```
 
 ### Check if Path leads to a File or a Directory
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\io\File.bi"
 
@@ -78,7 +78,7 @@ end if
 ```
 
 ### List Files inside a directory
-```
+```freebasic
 #include once "kiwi\lang\System.bi"
 #include once "kiwi\io\File.bi"
 
