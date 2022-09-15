@@ -14,7 +14,7 @@ Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
 print "File exists: " & myFile.exists()
 ```
 
-## Useful Examples
+## File Examples
 ### Create a new File
 ```freebasic
 #include once "kiwi\kiwi.bi"
