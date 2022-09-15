@@ -23,15 +23,11 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
-' In this example we will create an ArrayList that holds String.
-' String is a FreeBasic Standard Type variable
-
 ' Initialize a new ArrayList for String elements
 Dim myStringArrayList As ArrayList_String
 
 ' Add Data To myStringArrayList
 myStringArrayList.add("FreeBasic")
-myStringArrayList.add("Basic")
 myStringArrayList.add("Array")
 myStringArrayList.add("List")
 
