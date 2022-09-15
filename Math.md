@@ -3,8 +3,7 @@ Returns the greater of two values. Values can be [Byte](https://documentation.he
 
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\lang\Math.bi"
+#include once "kiwi\kiwi.bi"
 
 Dim a as Double, b as Double
 a = 3.14
@@ -18,8 +17,7 @@ Returns the greater of two values. Values can be [Byte](https://documentation.he
 
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\lang\Math.bi"
+#include once "kiwi\kiwi.bi"
 
 Dim a as Double, b as Double
 a = 3.14
@@ -33,8 +31,7 @@ Returns a double value with a positive sign, greater than or equal to 0 and less
 
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\lang\Math.bi"
+#include once "kiwi\kiwi.bi"
 
 ' Print a random number greater than or equal to 0 and less than 1
 print Math.random()
@@ -50,8 +47,7 @@ print Math.random() *(max-min+1) + min
 The Math.E value that is closer than any other to "e", the base of the natural logarithms.
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\lang\Math.bi"
+#include once "kiwi\kiwi.bi"
 
 ' Prints "e", the base of the natural logarithms
 print Math.E
@@ -61,8 +57,7 @@ print Math.E
 The Math.E value that is closer than any other to "e", the base of the natural logarithms.
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\lang\Math.bi"
+#include once "kiwi\kiwi.bi"
 
 ' Prints "PI", the ratio of the circumference of a circle to its diameter
 print Math.PI
