@@ -56,8 +56,9 @@ Type student
 	lastName As String
 End Type
 
-' Define a new ArrayList type that hold's student
-DefineArrayList(student)
+' Define a new ArrayList type that hold's student using the 
+' macro command "MACRO_DefineArrayList"
+MACRO_DefineArrayList(student)
 
 ' Initialize a new ArrayList to hold students
 Dim students As ArrayList_Student
