@@ -1,4 +1,4 @@
-## ArrayList
+# ArrayList
 Resizable-array implementation of the List interface. Implements all optional list operations,  permits all element types and maintains insertion order.
 
 The ArrayList class exists in the **kiwi/util/ArrayList.bi** file.<br>
@@ -18,8 +18,7 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 | ArrayList.**removeAll**()| Removes all of the elements from this ArrayList. The ArrayList will be empty after this call returns.|
 
 
-
-### Example with FreeBasic Standard Types
+## Example with FreeBasic Standard Types
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
@@ -40,7 +39,7 @@ for i as Integer = 0 to myStringArrayList.size()-1
 next
 ```
 
-### Example with User Defined Types (UDT)
+## Example with User Defined Types (UDT)
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
