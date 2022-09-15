@@ -15,7 +15,7 @@ b = 7.77
 print Math.min(a,b)
 ```
 
-## Math.max(a,b)
+## Function Math.max(a,b)
 **Description:** Returns the greater of two values. Values can be [Byte](https://documentation.help/FreeBASIC/KeyPgByte.html), [UByte](https://documentation.help/FreeBASIC/KeyPgUbyte.html), [Short](https://documentation.help/FreeBASIC/KeyPgShort.html), [UShort](https://documentation.help/FreeBASIC/KeyPgUshort.html), [Long](https://documentation.help/FreeBASIC/KeyPgLong.html), [Ulong](https://documentation.help/FreeBASIC/KeyPgUlong.html), [Integer](https://documentation.help/FreeBASIC/KeyPgInteger.html), [UInteger](https://documentation.help/FreeBASIC/KeyPgUinteger.html), [LongInt](https://documentation.help/FreeBASIC/KeyPgLongint.html), [ULongInt](https://documentation.help/FreeBASIC/KeyPgUlongint.html), [Single](https://documentation.help/FreeBASIC/KeyPgSingle.html) and [Double](https://documentation.help/FreeBASIC/KeyPgDouble.html)
 
 **Example Code:**
@@ -29,7 +29,7 @@ b = 7.77
 print Math.max(a,b)
 ```
 
-## Math.random()
+## Function Math.random()
 **Description:** Returns a double value with a positive sign, greater than or equal to 0 and less than 1.
 
 **Example Code:**
@@ -46,7 +46,7 @@ Dim max as Integer = 400
 print Math.random() *(max-min+1) + min
 ```
 
-## Math.E
+## Const Math.E
 **Description:** Math.E value is the value that is closer than any other to "e", the base of the natural logarithms.
 **Example Code:**
 ```freebasic
@@ -56,7 +56,7 @@ print Math.random() *(max-min+1) + min
 print Math.E
 ```
 
-## Math.PI
+## Const Math.PI
 **Description:** Math.Pi value is the value that is closer than any other to "pi", the ratio of the circumference of a circle to its diameter.
 **Example Code:**
 ```freebasic
