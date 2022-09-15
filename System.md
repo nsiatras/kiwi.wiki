@@ -10,7 +10,7 @@ specified position, to the specified position of the destination array.
 
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
+#include once "kiwi\kiwi.bi"
 
 Dim src(10) As String 
 Dim dest(10) As String
@@ -42,9 +42,9 @@ Returns the number of **milliseconds** elapsed since midnight (00:00:00), Januar
 
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
+#include once "kiwi\kiwi.bi"
 
-print System.currentTimeSeconds()
+print System.currentTimeMillis()
 ```
 
 ## System.lineSeparator()
@@ -53,7 +53,8 @@ On UNIX systems, it returns "\n" on<br>Microsoft Windows systems it returns "\r\
 
 **Example Code:**
 ```freebasic
-#include once "kiwi\lang\System.bi"
+#include once "kiwi\kiwi.bi"
+
 print System.lineSeparator
 ```
 
