@@ -55,7 +55,7 @@ On UNIX systems, it returns "\n" on<br>Microsoft Windows systems it returns "\r\
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
-print System.lineSeparator
+print System.lineSeparator()
 ```
 
 
