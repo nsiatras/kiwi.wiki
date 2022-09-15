@@ -1,5 +1,3 @@
-# System
-
 ## [Function] System.currentTimeSeconds()
 **Return Type:** [Long](https://documentation.help/FreeBASIC/KeyPgLong.html)<br>
 **Description:** Returns the number of **seconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
