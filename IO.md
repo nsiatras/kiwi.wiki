@@ -1,6 +1,6 @@
 ## File
 
-The File class is an abstract representation of file and directory pathnames.
+The File class is an abstract representation of file and directory pathnames.<br>
 Kiwi's File type can be found under **kiwi/io/File.bi** path
 
 ### Example on how to declare a File
