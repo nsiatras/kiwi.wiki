@@ -3,7 +3,9 @@
 The File class is an abstract representation of file and directory pathnames.<br>
 Kiwi's File type can be found under **kiwi/io/File.bi** path
 
-### Example on how to declare a File
+## File Examples
+
+### Simple File Declaration
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
@@ -14,7 +16,6 @@ Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
 print "File exists: " & myFile.exists()
 ```
 
-## File Examples
 ### Create a new File
 ```freebasic
 #include once "kiwi\kiwi.bi"
@@ -90,7 +91,6 @@ for i as Integer = 0 to ubound(filesInDirectory)
 	print "File " & i & " " & filesInDirectory(i).getPath()
 next
 ```
-
 
 ## File Class Methods
 
