@@ -27,17 +27,27 @@ For i As Integer = 0 To Ubound(dest)-1
 Next i
 ```
 
-## System.currentTimeSeconds
-Returns a date serial containing the system's date and time at execution time.
+## System.currentTimeSeconds()
+Returns the number of **seconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
 
 **Example Code:**
 ```freebasic
 #include once "kiwi\lang\System.bi"
 
-print System.currentTimeSeconds
+print System.currentTimeSeconds()
 ```
 
-## System.lineSeparator
+## System.currentTimeMillis()
+Returns the number of **milliseconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
+
+**Example Code:**
+```freebasic
+#include once "kiwi\lang\System.bi"
+
+print System.currentTimeSeconds()
+```
+
+## System.lineSeparator()
 Returns the system-dependent line separator string.
 On UNIX systems, it returns "\n" on<br>Microsoft Windows systems it returns "\r\n".
 
