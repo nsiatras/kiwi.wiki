@@ -21,8 +21,7 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 
 ### Example with FreeBasic Standard Types
 ```freebasic
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\util\ArrayList.bi"
+#include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds String.
 ' String is a FreeBasic Standard Type variable
@@ -47,8 +46,7 @@ next
 
 ### Example with User Defined Types (UDT)
 ```freebasic
-#include once "kiwi\lang\System.bi"
-#include once "kiwi\util\ArrayList.bi"
+#include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds Students
 Type student
