@@ -1,3 +1,5 @@
+StringUtils type contains methods for performing basic String functions.
+
 ## StringUtils.Split(stringToSplit as String, delimeter as String, result() as String)
 Splits the textToSplit string into multiple Strings, given the delimiter that separates them and adds them to the result array.
 
