@@ -4,8 +4,6 @@ The File class is an abstract representation of file and directory pathnames. Ki
 
 The File class can be found at **kiwi/io/File.bi** file.<br>
 
-## File Examples
-
 ## File Class Methods
 
 | Method | Description | 
@@ -20,6 +18,8 @@ The File class can be found at **kiwi/io/File.bi** file.<br>
 | File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
 | File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
 | File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
+
+## File Examples
 
 ### Simple File Declaration
 ```freebasic
