@@ -122,6 +122,7 @@ The FileReader object Reads text from character files using a default buffer siz
 | FileReader.**CloseFile()**| Closes the file Input Stream |
 | FileReader.**read()**| Reads a single character. Returns rhe character read, or -1 if the end of the stream has been reached |
 | FileReader.**getEncoding()**| Returns the name of the character encoding being used by this stream.|
+| FileReader.**reset()**| Resets the stream and the file can be readed again.|
 
 ## File Reader Examples
 
