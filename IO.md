@@ -2,6 +2,16 @@
 
 The File class is an abstract representation of file and directory pathnames. Kiwi's File type can be found under **kiwi/io/File.bi** path
 
+The File class can be found at **kiwi/io/File.bi** file.<br>
+
+## File Class Methods
+| Method | Description | 
+| ------------- | ------------- |
+| [Function] File.**isFile()**| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
+| [Function] File.**isDirectory()**|Returns true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
+| [Function] File.**exists()**| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
+| [Function] File.**canRead()**| Returns true if and only if the file specified by thisabstract pathname exists and can be read by the application. Otherwise it returns false|
+
 ## File Examples
 
 ### Simple File Declaration
