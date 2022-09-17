@@ -61,7 +61,7 @@ end if
 #include once "kiwi\kiwi.bi"
 
 ' Declare a new file
-Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 
 ' Check if path leads to a file
 if myFile.isFile() then
@@ -79,7 +79,7 @@ end if
 #include once "kiwi\kiwi.bi"
 
 ' Declare a new file
-Dim myDirectory as File = "C:\Users\nsiat\Desktop\"
+Dim myDirectory as File = File"C:\Users\nsiat\Desktop\")
 
 Dim filesInDirectory() as File 			' This array holds the files included in the directory
 myDirectory.listFiles(filesInDirectory())	' List all files from the directory to filesInDirectory() array
