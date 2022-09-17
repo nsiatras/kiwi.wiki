@@ -24,6 +24,7 @@ The File class can be found at **kiwi/io/File.bi** file.<br>
 ### Simple File Declaration
 ```freebasic
 #include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
 
 ' Declare a new file
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
@@ -35,17 +36,13 @@ print "File exists: " & myFile.exists()
 ### Create a new File
 ```freebasic
 #include once "kiwi\kiwi.bi"
-
-Dim result as Boolean
+#include once "kiwi\io.bi"
 
 ' Declare a new file
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 
 ' Try creating the file
-result = myFile.createNewFile()
-
-' Check if file has been created
-if result = true then
+if myFile.createNewFile() = true then
 	print "File " & myFile.getPath() & " has been created!"
 else
 	print "Unable to create file " & myFile.getPath() & "!"
@@ -55,27 +52,27 @@ end if
 ### Delete a File
 ```freebasic
 #include once "kiwi\kiwi.bi"
-
-Dim result as Boolean = false
+#include once "kiwi\io.bi"
 
 ' Declare a new file
-Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test2.txt")
 
-' Check if file exists and delete it
+' Check if file exists and  try delete it
 if myFile.exists() then
-	result = myFile.deleteFile()
-end if
-
-if result = true then
-	print "File " & myFile.getPath() & " has been deleted!"
+	if myFile.deleteFile() then
+		print "File " & myFile.getPath() & " has been deleted!"
+	else
+		print "Unable to delete file " & myFile.getPath()
+	end if
 else
-	print "Unable to delete file " & myFile.getPath()
+	print "File doesn't exist!"
 end if
 ```
 
 ### Check if Path leads to a File or a Directory
 ```freebasic
 #include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
 
 ' Declare a new file
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
@@ -94,6 +91,7 @@ end if
 ### List Files inside a directory
 ```freebasic
 #include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
 
 ' Declare a new file
 Dim myDirectory as File = File("C:\Users\nsiat\Desktop\")
