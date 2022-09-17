@@ -4,16 +4,22 @@ The File class is an abstract representation of file and directory pathnames. Ki
 
 The File class can be found at **kiwi/io/File.bi** file.<br>
 
+## File Examples
+
 ## File Class Methods
+
 | Method | Description | 
 | ------------- | ------------- |
-| [Function] File.**isFile()**| Returns **true** if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return **false**|
-| [Function] File.**isDirectory()**|Returns **true** if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return **false**|
-| [Function] File.**exists()**| Returns **true** if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return **false**|
-| [Function] File.**canRead()**| Returns **true** if and only if the file specified by thisabstract pathname exists and can be read by the application. Otherwise it returns **false**|
-| [Function] File.**canWrite()**| Returns **true** if and only if the file system actually contains a file denoted by this abstract pathname and the application is allowed to write to the file.Otherwise it returns **false**
-
-## File Examples
+| File.**isFile()**| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
+| File.**isDirectory()**| Returns true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
+| File.**exists()**| Returns true if and only if the file or directory denoted by this abstract pathname exists.|
+| File.**canRead()**| Returns true if the application can read the file denoted by this abstract pathname.|
+| File.**canWrite()**|  Returns true if the application can write the file denoted by this abstract pathname.|
+| File.**createNewFile()**| Atomically creates a new, empty file named by this abstract pathname if and only if a file with this name does not yet exist.|
+| File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
+| File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
+| File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
+| File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
 
 ### Simple File Declaration
 ```freebasic
@@ -102,20 +108,6 @@ for i as Integer = 0 to ubound(filesInDirectory)
 next
 ```
 
-## File Class Methods
-
-| Method | Description | 
-| ------------- | ------------- |
-| File.**isFile()**| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
-| File.**isDirectory()**| Returns true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
-| File.**exists()**| Returns true if and only if the file or directory denoted by this abstract pathname exists.|
-| File.**canRead()**| Returns true if the application can read the file denoted by this abstract pathname.|
-| File.**canWrite()**|  Returns true if the application can write the file denoted by this abstract pathname.|
-| File.**createNewFile()**| Atomically creates a new, empty file named by this abstract pathname if and only if a file with this name does not yet exist.|
-| File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
-| File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
-| File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
-| File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
 
 # FileReader
 
