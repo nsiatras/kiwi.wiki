@@ -164,7 +164,7 @@ Dim reader as FileReader = FileReader(myFile, charsetToUse)
 ' Try to open the file
 if reader.OpenFile() = true then
 
-	' Read each char of the File and print it on screen
+    ' Read each char of the File and print it on screen
     Dim c as Integer = reader.read()
     while (c <> -1)
         print WChr(c);
