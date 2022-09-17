@@ -158,7 +158,6 @@ Dim reader as FileReader = FileReader(File("C:\Users\nsiat\Desktop\Test.txt"), _
 
 ' Try to open the file
 if reader.OpenFile() then
-  close
   
   ' Read each char of the File and print it on screen
   Dim c as Integer = reader.read()
