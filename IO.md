@@ -114,4 +114,15 @@ next
 The FileReader object Reads text from character files using a default buffer size. Decoding from bytes to characters uses either a specified charset or the platform's default charset.
 
 
+## FileReader Class Methods
+
+| Method | Description | 
+| ------------- | ------------- |
+| FileReader.**OpenFile()**| Opens a file Input Stream and returns true if file exists and can be read |
+| FileReader.**CloseFile()**| Closes the file Input Stream |
+| FileReader.**read()**| Reads a single character. Returns rhe character read, or -1 if the end of the stream has been reached |
+| FileReader.**getEncoding()**| Returns the name of the character encoding being used by this stream.|
+
+
+
 
