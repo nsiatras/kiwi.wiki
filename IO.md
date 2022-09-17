@@ -152,30 +152,26 @@ reader.CloseFile()
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
 
-' Create an instance of a new File
-Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
-
 ' Initialize the charset to use during file read
 Dim charsetToUse as Charset = Charset.forName("utf-8") 
 
 ' Create a FileReader
-Dim reader as FileReader = FileReader(myFile, charsetToUse)
+Dim reader as FileReader = FileReader(File("C:\Users\nsiat\Desktop\Test.txt"), charsetToUse)
 
 ' Try to open the file
-Dim fileOpened as Boolean = reader.OpenFile()
-if fileOpened = false then
-    print "Unable to open the file! Check if file is saved as 'UTF-8-BOM'"
+if reader.OpenFile() then
+  ' Read each char of the File and print it on screen
+  Dim c as Integer = reader.read()
+  while (c <> -1)
+      print WChr(c);
+      c = reader.read()
+  wend
+  
+  ' Close the File
+  reader.CloseFile()
 else
-	' Read each char of the File and print it on screen
-	Dim c as Integer = reader.read()
-	while (c <> -1)
-		print WChr(c);
-		c = reader.read()
-	wend
-
-	' Close the File
-	reader.CloseFile()
-end if
+  print "Unable to open the file! Check if file is saved as 'UTF-8-BOM'"
+endif
 ```
 
 
