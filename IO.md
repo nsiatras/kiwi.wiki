@@ -155,8 +155,11 @@ reader.CloseFile()
 ' Initialize the charset to use during file read
 Dim charsetToUse as Charset = Charset.forName("utf-8") 
 
+' Create an instance of a new File
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
+
 ' Create a FileReader
-Dim reader as FileReader = FileReader(File("C:\Users\nsiat\Desktop\Test.txt"), charsetToUse)
+Dim reader as FileReader = FileReader(myFile, charsetToUse)
 
 ' Try to open the file
 if reader.OpenFile() then
