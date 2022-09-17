@@ -9,7 +9,7 @@ The File class is an abstract representation of file and directory pathnames. Ki
 #include once "kiwi\kiwi.bi"
 
 ' Declare a new file
-Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 
 ' Check if file exists and print the result
 print "File exists: " & myFile.exists()
@@ -22,7 +22,7 @@ print "File exists: " & myFile.exists()
 Dim result as Boolean
 
 ' Declare a new file
-Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 
 ' Try creating the file
 result = myFile.createNewFile()
@@ -42,7 +42,7 @@ end if
 Dim result as Boolean = false
 
 ' Declare a new file
-Dim myFile as File = "C:\Users\nsiat\Desktop\Test.txt"
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 
 ' Check if file exists and delete it
 if myFile.exists() then
@@ -105,6 +105,10 @@ next
 | File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
 | File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
 | File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
+
+# FileReader
+
+The FileReader object Reads text from character files using a default buffer size. Decoding from bytes to characters uses either a specified charset or the platform's default charset.
 
 
 
