@@ -91,7 +91,6 @@ for i as Integer = 0 to 9
 	myArrayList.add(Math.random())
 next i 
 
-
 print "ArrayList Elements Before Sort:"
 for i as Integer = 0 to myArrayList.size()-1
 	print "Element " & i &" = " & myArrayList.get(i)
