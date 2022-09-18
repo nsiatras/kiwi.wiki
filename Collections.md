@@ -83,18 +83,18 @@ The following example will sort an ArrayList holding 10 random double values.
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
-' Initialize a new ArrayList for String elements
-Dim myStringArrayList As ArrayList_Double
+' Initialize a new ArrayList for Double elements
+Dim myArrayList As ArrayList_Double
 
 ' Add 10 Random double values to myStringArrayList
 for i as Integer = 0 to 9
-	myStringArrayList.add(Math.random())
+	myArrayList.add(Math.random())
 next i 
 
 
 print "ArrayList Elements Before Sort:"
-for i as Integer = 0 to myStringArrayList.size()-1
-	print "Element " & i &" = " & myStringArrayList.get(i)
+for i as Integer = 0 to myArrayList.size()-1
+	print "Element " & i &" = " & myArrayList.get(i)
 next
 
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
@@ -110,13 +110,13 @@ end function
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 ' Sort the array using the comparator
-myStringArrayList.sort(myComparator)
+myArrayList.sort(myComparator)
 
 ' Print the Sorted Data of the ArrayList
 print ""
 print "ArrayList Elements After Sort:"
-for i as Integer = 0 to myStringArrayList.size()-1
-	print "Element " & i &" = " & myStringArrayList.get(i)
+for i as Integer = 0 to myArrayList.size()-1
+	print "Element " & i &" = " & myArrayList.get(i)
 next
 ```
 
