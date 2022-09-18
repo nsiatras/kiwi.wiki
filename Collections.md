@@ -16,7 +16,8 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 | ArrayList.**set**(byval index as integer, byref element as list_type) | Replaces the element at the specified position in this list with the specified element and returns the element previously at the specified position.|
 | ArrayList.**size**()| Returns the number of elements in this ArrayList.|
 | ArrayList.**isEmpty**()| Returns true if this ArrayList contains no elements.|
-| ArrayList.**removeAll**()| Removes all of the elements from this ArrayList. The ArrayList will be empty after this call returns.|
+| ArrayList.**sort**(byref c as Comparator)| Sorts this ArrayList according to the order induced by the specified Comparator. |
+| ArrayList.**clean**()| Removes all of the elements from this ArrayList. The ArrayList will be empty after this call returns.|
 
 
 ## Example with FreeBasic Standard Types
