@@ -86,7 +86,7 @@ The following example will sort an ArrayList holding 10 random double values.
 ' Initialize a new ArrayList for Double elements
 Dim myArrayList As ArrayList_Double
 
-' Add 10 Random double values to myStringArrayList
+' Add 10 Random double values to myArrayList
 for i as Integer = 0 to 9
 	myArrayList.add(Math.random())
 next i 
