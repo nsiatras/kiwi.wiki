@@ -19,6 +19,7 @@ The File class can be found at **kiwi/io/File.bi** file.<br>
 | File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
 | File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
 | File.**getSize()**| Returns the size of a file (in bytes)|
+| File.**pathSeparator**| The system-dependent path-separator character, represented as a string for convenience.
 
 ## File Examples
 
