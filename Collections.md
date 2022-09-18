@@ -103,8 +103,8 @@ Type myComparator extends Comparator_Double
 End Type
 
 function myComparator.compare(a as Double, b as Double) as Integer
-	return iif(a < b , -1, 1) ' Ascending
-	'return iif(a > b , -1, 1) ' Descending
+	'return iif(a>=b, 1, -1) ' Ascending
+	return iif(a<=b , 1, -1) 'Descending
 end function
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
