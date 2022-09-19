@@ -48,7 +48,7 @@ next
 ' In this example we will create an ArrayList that holds Students
 Type student
 	firstName as String
-	lastName As String
+	lastName as String
 End Type
 
 ' Define a new ArrayList type that hold's student using the 
@@ -56,9 +56,9 @@ End Type
 MACRO_DefineArrayList(student)
 
 ' Initialize a new ArrayList to hold students
-Dim students As ArrayList(student)
+Dim students as ArrayList(student)
 
-Dim student1 As student
+Dim student1 as student
 student1.firstName = "Nikos"
 student1.lastName = "Siatras"
 students.Add(student1) ' Add student1 to students ArrayList
@@ -84,7 +84,7 @@ The following example will sort an ArrayList holding 10 random double values.
 #include once "kiwi\kiwi.bi"
 
 ' Initialize a new ArrayList for Double elements
-Dim myArrayList As ArrayList(Double)
+Dim myArrayList as ArrayList(Double)
 
 ' Add 10 Random double values to myArrayList
 for i as Integer = 0 to 9
