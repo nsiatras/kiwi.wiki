@@ -97,7 +97,7 @@ for i as Integer = 0 to myArrayList.size()-1
 next
 
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
-' Initialize a comparator in order to sort the array
+' Create a Comparator(Double) in order to sort the array
 Type myComparator extends Comparator(Double)
 	declare function compare(a as Double, b as Double) as Integer
 End Type
