@@ -98,7 +98,7 @@ next
 
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 ' Initialize a comparator in order to sort the array
-Type myComparator extends Comparator_Double
+Type myComparator extends Comparator(Double)
 	declare function compare(a as Double, b as Double) as Integer
 End Type
 
