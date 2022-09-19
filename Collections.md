@@ -25,7 +25,7 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 #include once "kiwi\kiwi.bi"
 
 ' Initialize a new ArrayList for String elements
-Dim myStringArrayList As ArrayList_String
+Dim myStringArrayList As ArrayList(String)
 
 ' Add Data To myStringArrayList
 myStringArrayList.add("FreeBasic")
@@ -56,7 +56,7 @@ End Type
 MACRO_DefineArrayList(student)
 
 ' Initialize a new ArrayList to hold students
-Dim students As ArrayList_Student
+Dim students As ArrayList(student)
 
 Dim student1 As student
 student1.firstName = "Nikos"
@@ -84,7 +84,7 @@ The following example will sort an ArrayList holding 10 random double values.
 #include once "kiwi\kiwi.bi"
 
 ' Initialize a new ArrayList for Double elements
-Dim myArrayList As ArrayList_Double
+Dim myArrayList As ArrayList(Double)
 
 ' Add 10 Random double values to myArrayList
 for i as Integer = 0 to 9
@@ -137,7 +137,7 @@ End Type
 MACRO_DefineArrayList(student)
 
 ' Initialize a new ArrayList to hold students
-Dim studentsList As ArrayList_Student
+Dim studentsList As ArrayList(student)
 
 Dim student1 As student
 student1.firstName = "Nikos"
@@ -161,7 +161,7 @@ studentsList.Add(student3) ' Add student3 to students ArrayList
 ' Initialize a Comparator_Student in order to sort 'student' type
 MACRO_DefineComparator(student)
 
-Type studentComparator extends Comparator_Student
+Type studentComparator extends Comparator(student)
 	declare function compare(a as student, b as student) as Integer
 End Type
 
@@ -207,7 +207,7 @@ next
 ''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 ' Define a comparator Type
 MACRO_DefineComparator(Double)
-Type myComparator extends Comparator_Double
+Type myComparator extends Comparator(Double)
 	declare function compare(a as Double, b as Double) as Integer
 End Type
 
