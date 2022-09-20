@@ -1,1 +1,1 @@
-This is the Charset Type of Kiwi. It can be found under kiwi\nio\Charset.bi file.
+This is the Charset Type of Kiwi. It exists inside the **kiwi\nio\Charset.bi** file.
