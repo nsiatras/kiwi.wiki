@@ -34,7 +34,7 @@ print System.lineSeparator()
 ## [Sub] System.arraycopy()<br>
 **Declaration:** 
 ```freebasic 
-Sub System.arraycopy overload(src() As Type, srcPos as Type, dest() As Boolean, destPos as Type, length as Type)
+Sub System.arraycopy overload(src() As Type, srcPos as Integer, dest() As Type, destPos as Type, length as Integer)
 ```
 
 **Description:** Copies an array from the specified source array, beginning at the specified position, to the specified position of the destination array.
