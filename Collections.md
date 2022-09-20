@@ -52,8 +52,7 @@ Type student
 	lastName as String
 End Type
 
-' Define a new ArrayList type that hold's student using the 
-' macro command "MACRO_DefineArrayList"
+' Tells FreeBasic, that you want to use an ArrayList with "Student" variables
 MACRO_DefineArrayList(student)
 
 ' Initialize a new ArrayList to hold students
