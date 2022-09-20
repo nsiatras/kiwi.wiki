@@ -1,0 +1,105 @@
+The File class is an abstract representation of file and directory pathnames. Kiwi's File type can be found under **kiwi/io/File.bi** path
+
+## File Class Methods
+
+| Method | Description | 
+| ------------- | ------------- |
+| File.**isFile()**| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
+| File.**isDirectory()**| Returns true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
+| File.**exists()**| Returns true if and only if the file or directory denoted by this abstract pathname exists.|
+| File.**canRead()**| Returns true if the application can read the file denoted by this abstract pathname.|
+| File.**canWrite()**|  Returns true if the application can write the file denoted by this abstract pathname.|
+| File.**createNewFile()**| Atomically creates a new, empty file named by this abstract pathname if and only if a file with this name does not yet exist.|
+| File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
+| File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
+| File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
+| File.**getPath()**| Converts abstract pathname into a pathname string and returns it.|
+| File.**getSize()**| Returns the size of a file (in bytes)|
+| File.**pathSeparator**| The system-dependent path-separator character, represented as a string for convenience.
+
+## File Examples
+
+### Simple File Declaration
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
+
+' Declare a new file
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
+
+' Check if file exists and print the result
+print "File exists: " & myFile.exists()
+```
+
+### Create a new File
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
+
+' Declare a new file
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
+
+' Try creating the file
+if myFile.createNewFile() = true then
+	print "File " & myFile.getPath() & " has been created!"
+else
+	print "Unable to create file " & myFile.getPath() & "!"
+end if
+```
+
+### Delete a File
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
+
+' Declare a new file
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test2.txt")
+
+' Check if file exists and  try delete it
+if myFile.exists() then
+	if myFile.deleteFile() then
+		print "File " & myFile.getPath() & " has been deleted!"
+	else
+		print "Unable to delete file " & myFile.getPath()
+	end if
+else
+	print "File doesn't exist!"
+end if
+```
+
+### Check if Path leads to a File or a Directory
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
+
+' Declare a new file
+Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
+
+' Check if path leads to a file
+if myFile.isFile() then
+	print "Path " & myFile.getPath() & " leads to a file"
+end if
+
+' Check if path leads to a directory
+if myFile.isDirectory() then
+	print "Path " & myFile.getPath() & " leads to a directory"
+end if
+```
+
+### List Files inside a directory
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi"
+
+' Declare a new file 
+Dim myDirectory as File = File(Environ("userprofile"))
+
+Dim filesInDirectory() as File 				' This array holds the files included in the directory
+myDirectory.listFiles(filesInDirectory())	' List all files from the directory to filesInDirectory() array
+
+print "Files count: " & ubound(filesInDirectory) + 1
+
+for i as Integer = 0 to ubound(filesInDirectory)
+	print "File " & i & " " & filesInDirectory(i).getPath()
+next
+```
