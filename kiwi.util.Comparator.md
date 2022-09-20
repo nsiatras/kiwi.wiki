@@ -1,6 +1,4 @@
-
-# Comparator
-A comparison function, which imposes a total ordering onsome collection of objects.  Comparators can be passed to a sort method such as Collections.sort, Arrays.sort(Object[],Comparator) etc.
+Comparator is a comparison function, which imposes a total ordering onsome collection of objects.  Comparators can be passed to a sort method such as Collections.sort, Arrays.sort(Object[],Comparator) etc.
 
 ## How to sort an Array using a Comparator
 The following example will sort an Array holding 10 random double values.
