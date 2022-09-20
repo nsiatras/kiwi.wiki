@@ -184,6 +184,9 @@ for i as Integer = 0 to studentsList.size()-1
 next i
 ```
 
+# Queue
+A collection designed for holding elements prior to processing. Besides basic Collection operations, queues provide additional insertion, extraction, and inspection operations.
+
 # Comparator
 A comparison function, which imposes a total ordering onsome collection of objects.  Comparators can be passed to a sort method such as Collections.sort, Arrays.sort(Object[],Comparator) etc.
 
