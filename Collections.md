@@ -218,6 +218,39 @@ while myQueue.isEmpty() = false
 	print myQueue.poll()
 wend
 ```
+## Queue with User Defined Types (UDT)
+The following example will add "Student", a user defined type, to a Queue and then will use a while loop to poll each element and print it on screen.
+```freebasic
+#include once "kiwi\kiwi.bi"
+
+' In this example we will create an ArrayList that holds Students
+Type Student
+	firstName as String
+	lastName as String
+End Type
+
+' Tells FreeBasic, that you want to use a Queue with "Student" variables
+MACRO_DefineQueue(student)
+
+' Initialize a new Queue to hold Students
+Dim studentsQueue as Queue(student)
+
+Dim student1 as student
+student1.firstName = "Nikos"
+student1.lastName = "Siatras"
+studentsQueue.Add(student1) ' Add student1 to studentsQueue
+
+Dim student2 As student
+student2.firstName = "Elon"
+student2.lastName = "Musk"
+studentsQueue.Add(student2) ' Add student2 to studentsQueue
+
+while studentsQueue.isEmpty() = false
+	Dim tmp as Student = studentsQueue.poll()
+	print "Student " & tmp.firstName &" " & tmp.lastName &" was in the Queue"
+wend
+
+```
 
 # Comparator
 A comparison function, which imposes a total ordering onsome collection of objects.  Comparators can be passed to a sort method such as Collections.sort, Arrays.sort(Object[],Comparator) etc.
