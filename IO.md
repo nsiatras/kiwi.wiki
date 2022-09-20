@@ -17,7 +17,7 @@ The File class can be found at **kiwi/io/File.bi** file.<br>
 | File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
 | File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
 | File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
-| File.**getPath(pathname as String)**| Converts abstract pathname into a pathname string and returns it.|
+| File.**getPath()**| Converts abstract pathname into a pathname string and returns it.|
 | File.**getSize()**| Returns the size of a file (in bytes)|
 | File.**pathSeparator**| The system-dependent path-separator character, represented as a string for convenience.
 
