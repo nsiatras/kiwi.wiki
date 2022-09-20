@@ -1,7 +1,7 @@
 
 # FileReader
 
-The FileReader object Reads text from character files using a default buffer size. Decoding from bytes to characters uses either a specified charset or the platform's default charset.
+The FileReader object Reads text from character files using a default buffer size. Decoding from bytes to characters uses either a specified charset or the FreebBasic's default charset (Ascii).
 
 
 ## FileReader Class Methods
