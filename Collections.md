@@ -199,6 +199,26 @@ A collection designed for holding elements prior to processing. Besides basic Co
 | Queue.**size**()| Returns the number of elements in this Queue.|
 | Queue.**isEmpty**()| Returns true if this Queue contains no elements.|
 
+## Simple Queue Example
+The following example will add 10 random double values to a Queue and then will use a while loop to poll each value and print it on screen.
+```freebasic
+#include once "kiwi\kiwi.bi"
+
+' Initialize a new Queue to hold Double variables
+Dim myQueue as Queue(Double)
+
+' Add 10 Random double values to myQueue
+for i as Integer = 0 to 9
+	myQueue.add(Math.random())
+next i 
+
+' De-Queue each element from the queue, until the queue is empty,
+' and print
+while myQueue.isEmpty() = false
+	print myQueue.poll()
+wend
+```
+
 # Comparator
 A comparison function, which imposes a total ordering onsome collection of objects.  Comparators can be passed to a sort method such as Collections.sort, Arrays.sort(Object[],Comparator) etc.
 
