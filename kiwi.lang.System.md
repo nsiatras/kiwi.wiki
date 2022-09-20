@@ -54,17 +54,18 @@ Sub System.arraycopy overload(src() As Type, srcPos as Integer, dest() As Type, 
 
 'This example code will add 10 strings to array src and 
 'copy them to array dest using the System.arrayCopy method.
+
 Dim src(0 to 9) As String 
 Dim dest(0 to 9) As String
-Dim i as Integer
 
-for i = 0 to 9
+for i as Integer = 0 to 9
     src(i) = "String #" & str(i)
 next
 
-System.arraycopy(src(), 0, dest(), 0 , 10)
+' Copy array src to dest
+System.arraycopy(src(), 0, dest(), 0 , Ubound(dest)+1)
 
-For i As Integer = 0 To Ubound(dest)
+For i as Integer = 0 To Ubound(dest)
     Print dest(i)
 Next i
 ```
