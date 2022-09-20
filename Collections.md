@@ -187,6 +187,18 @@ next i
 # Queue
 A collection designed for holding elements prior to processing. Besides basic Collection operations, queues provide additional insertion, extraction, and inspection operations.
 
+## Queue Class Methods
+| Method | Description | 
+| ------------- | ------------- |
+| Queue.**add**(byref e as list_type)| Inserts the specified element into this queue if it is possible to do so immediately without violating capacity restrictions, returning True upon success.|
+| Queue.**addAll**(byref c as list_type)| Adds all of the elements of the give collection to this collection.  The behavior of this operation is undefined if the specified collection is modified while the operation is in progress.|
+| Queue.**poll**()| Retrieves and removes the head of this queue.|
+| Queue.**peekFirst**()| Retrieves, but does not remove, the head of this queue|
+| Queue.**peekLast**()| Retrieves, but does not remove, the last element of this queue|
+| Queue.**clean**()| Removes all of the elements from this Queue. The Queue will be empty after this call returns.|
+| Queue.**size**()| Returns the number of elements in this Queue.|
+| Queue.**isEmpty**()| Returns true if this Queue contains no elements.|
+
 # Comparator
 A comparison function, which imposes a total ordering onsome collection of objects.  Comparators can be passed to a sort method such as Collections.sort, Arrays.sort(Object[],Comparator) etc.
 
