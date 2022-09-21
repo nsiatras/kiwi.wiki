@@ -26,7 +26,7 @@ Dim a as Double, b as Double
 a = 3.14
 b = 7.77
 
-print Math.max(a,b)
+print Math.max(a, b)
 ```
 
 ## Function Math.random()
