@@ -20,7 +20,7 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 | ArrayList.**clean**()| Removes all of the elements from this ArrayList. The ArrayList will be empty after this call returns.|
 
 
-## ArrayList with FreeBasic Standard Types
+## Example - ArrayList with FreeBasic Standard Types
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
@@ -41,7 +41,7 @@ for i as Integer = 0 to myStringArrayList.size()-1
 next
 ```
 
-## ArrayList with User Defined Types (UDT)
+## Example - ArrayList with User Defined Types (UDT)
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
@@ -76,7 +76,7 @@ for i as Integer = 0 to students.size()-1
 next i
 ```
 
-## How to sort an ArrayList Holding Standard Type Values
+## Example - How to sort an ArrayList Holding Standard Type Values
 The following example will sort an ArrayList holding 10 random double values.
 
 ```freebasic
@@ -118,7 +118,7 @@ for i as Integer = 0 to myArrayList.size()-1
 next
 ```
 
-## How to sort an ArrayList Holding User Defined Types (UDT)
+## Example - How to sort an ArrayList Holding User Defined Types (UDT)
 The following example will add 3 "Student" type objects to an ArrayList and then will sort it by Student.grade.
 
 ```freebasic
