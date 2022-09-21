@@ -16,7 +16,7 @@ The FileReader object Reads text from character files using a default buffer siz
 
 ## File Reader Examples
 
-### Simple File Read example
+### Example - Simple File Read
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
@@ -37,7 +37,7 @@ wend
 reader.CloseFile()
 ```
 
-### Unicode File Read
+### Example - Unicode File Read
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
