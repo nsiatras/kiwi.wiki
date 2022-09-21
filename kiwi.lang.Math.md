@@ -39,7 +39,6 @@ print Math.max(a, b)
 ' Print a random number greater than or equal to 0 and less than 1
 print Math.random()
 
-
 ' Print a random number greater than or equal to 200 and less than 400
 Dim min as Integer = 200
 Dim max as Integer = 400
