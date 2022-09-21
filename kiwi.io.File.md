@@ -11,7 +11,7 @@ The File class is an abstract representation of file and directory pathnames. Ki
 | File.**canWrite()**|  Returns true if the application can write the file denoted by this abstract pathname.|
 | File.**createNewFile()**| Atomically creates a new, empty file named by this abstract pathname if and only if a file with this name does not yet exist.|
 | File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
-| File.**listFiles(files() as File)**| Returns an array of Files contained in the directory denoted by this |
+| File.**listFiles**(files() as File)| Returns an array of Files contained in the directory denoted by this |
 | File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
 | File.**getPath()**| Converts abstract pathname into a pathname string and returns it.|
 | File.**getSize()**| Returns the size of a file (in bytes)|
