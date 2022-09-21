@@ -18,7 +18,7 @@ To use User Defined Types (UDT), you must call the **MACRO_DefineQueue** macro b
 | Queue.**size**()| Returns the number of elements in this Queue.|
 | Queue.**isEmpty**()| Returns true if this Queue contains no elements.|
 
-## Simple Queue Example
+## Example - Queue with FreeBasic Standard Type
 The following example will add 10 random double values to a Queue and then will use a while loop to poll each value and print it on screen.
 ```freebasic
 #include once "kiwi\kiwi.bi"
@@ -37,7 +37,7 @@ while myQueue.isEmpty() = false
 	print myQueue.poll()
 wend
 ```
-## Queue with User Defined Types (UDT)
+## Example - Queue with User Defined Types (UDT)
 The following example will add "Student", a user defined type, to a Queue and then will use a while loop to poll each element and print it on screen.
 ```freebasic
 #include once "kiwi\kiwi.bi"
