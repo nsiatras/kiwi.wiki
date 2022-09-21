@@ -12,7 +12,7 @@ Dim a as Double, b as Double
 a = 3.14
 b = 7.77
 
-print Math.min(a,b)
+print Math.min(a, b)
 ```
 
 ## Function Math.max(a,b)
