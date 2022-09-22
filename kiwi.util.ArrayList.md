@@ -13,6 +13,8 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 | ArrayList.**add**(index as UInteger, byref e as list_type)| **Inserts** the specified element at the specified position in this list.Shifts the element currently at that position (if any) and anysubsequent elements to the right (adds one to their indices).|
 | ArrayList.**addAll**(byref c as Collection)| Adds all of the elements of the give collection to this collection. |
 | ArrayList.**remove**(byval index as Integer)| Removes the element at the specified position in this list and returns it|
+| ArrayList.**indexOf**(byref e as list_type)| Returns the index of the first occurrence of the specified element in this list, or -1 if this list does not contain the element.|
+| ArrayList.**contains**(byref e as list_type)| Returns true if this list contains the specified element.|
 | ArrayList.**set**(byval index as integer, byref element as list_type) | Replaces the element at the specified position in this list with the specified element and returns the element previously at the specified position.|
 | ArrayList.**size**()| Returns the number of elements in this ArrayList.|
 | ArrayList.**isEmpty**()| Returns true if this ArrayList contains no elements.|
