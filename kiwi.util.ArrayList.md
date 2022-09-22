@@ -51,10 +51,6 @@ Type Student
 	lastName as String
 End Type
 
-operator = (a as student, b as student) as Integer
-    return a.firstName = b.firstName AND a.lastName = b.LastName
-end operator
-
 ' Tells FreeBasic, that you want to use an ArrayList with "Student" variables
 MACRO_DefineArrayList(Student)
 
