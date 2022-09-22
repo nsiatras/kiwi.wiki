@@ -17,10 +17,9 @@ CAUTION: **Although the following code example explains how to read a Unicode fi
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
 
-' Initialize a File, a charset and a FileReader
+' Initialize a File and a FileReader
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
-Dim myCharset as Charset = Charset.forName("utf-8")
-Dim myReader as FileReader = FileReader(myFile, myCharset)
+Dim myReader as FileReader = FileReader(myFile, Charset.forName("utf-8"))
 
 ' Initialize a BufferedReader. The BufferedReader will be used to
 ' read the text file line-by-line
