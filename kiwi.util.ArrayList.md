@@ -165,8 +165,12 @@ Type studentComparator extends Comparator(student)
 End Type
 
 function studentComparator.compare(a as student, b as student) as Integer	
-	'return iif(a.grade >= b.grade , 1, -1) ' Ascending
-	return iif(a.grade <= b.grade , 1, -1) ' Descending
+	if a.grade = b.grade then
+		return 0
+	else
+		'return iif(a.grade > b.grade , 1, -1) ' Ascending
+		return iif(a.grade < b.grade , 1, -1) ' Descending
+	end if
 end function
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
