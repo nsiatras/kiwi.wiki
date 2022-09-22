@@ -15,3 +15,9 @@ Type Student extends KObject ' Always inherit from KObject for all UDTs
 	grade as Double
 End Type
 ```
+
+## KObject Class Methods
+| Method | Description | 
+| ------------- | ------------- |
+| KObject.**toString()**| Returns a string representation of this KObject.|
+| KObject.**getUniqueID()**| Returns a unique Integer ID of this KObject|
