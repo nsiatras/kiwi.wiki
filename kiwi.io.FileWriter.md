@@ -22,7 +22,7 @@ The FileWriter class exists in the **kiwi/io/FileWriter.bi** file.
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 
 ' Initialize a File Writer
-Dim myWriter as FileWriter = FileWriter(myFile, Charset.forName("ascii"))
+Dim myWriter as FileWriter = FileWriter(myFile, Charset.UTF8)
 
 ' The fist line will be written to the text file
 myWriter.write("Hello!" & System.lineSeparator) 
