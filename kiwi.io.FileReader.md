@@ -1,5 +1,6 @@
 The FileReader object Reads text from character files using a default buffer size. Decoding from bytes to characters uses either a specified charset or the FreeBasic's default charset (Ascii).
 
+The FileReader class exists in the **kiwi/io/FileWriter.bi** file.
 
 ## FileReader Class Methods
 
