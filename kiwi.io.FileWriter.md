@@ -25,7 +25,7 @@ Dim myWriter as FileWriter = FileWriter(myFile, Charset.UTF8) ' Using UTF-8 Char
 ' The fist line will be written to the text file
 myWriter.write("Hello!" & System.lineSeparator) 
 
-' The next 3 lines will be appended to text
+' The next 3 lines will be appended
 myWriter.append("This is simple Text file" & System.lineSeparator) 
 myWriter.append("created by Kiwi Framework" & System.lineSeparator)
 myWriter.append("for FreeBasic :)" & System.lineSeparator)
