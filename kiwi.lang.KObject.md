@@ -1,5 +1,7 @@
 KObject is the building block of Kiwi. Every **User Defined Type (UDT)** must **inherit KObject** in order to work properly with collections and other Kiwi's features.
 
+KObject exists in **kiwi\lang\KObject.bi** file
+
 ## How to inherit KObject
 In the following example we create a **Student** User Defined Type (UDT) in which we inherit KObject using the **extends** keyword.
 
