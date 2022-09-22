@@ -28,7 +28,6 @@ Dim reader as FileReader = FileReader(myFile, charsetToUse)
 Dim bReader as BufferedReader = BufferedReader(reader)
 
 if bReader.OpenStream() = true then
-
 	Dim lineStr as String = bReader.readLine()
 	while lineStr <> ""
 		print lineStr;	' Print each line !
