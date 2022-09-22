@@ -13,14 +13,14 @@ CAUTION: **Although the following code example explains how to read a Unicode fi
 
 ## BufferedReader Examples
 
-### Example - Read a File line-by-line using a BufferedReader
+### Example - Read a File line-by-line
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
 
 ' Initialize a File and a FileReader
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
-Dim myReader as FileReader = FileReader(myFile, Charset.forName("utf-8"))
+Dim myReader as FileReader = FileReader(myFile, Charset.UTF8) ' Use UTF-8 Charset
 
 ' Initialize a BufferedReader. The BufferedReader will be used to
 ' read the text file line-by-line
