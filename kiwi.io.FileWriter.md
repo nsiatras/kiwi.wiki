@@ -11,9 +11,9 @@ The FileWriter class exists in the **kiwi/io/FileWriter.bi** file.
 | FileReader.**getEncoding()**| Returns the name of the character encoding being used by this stream.|
 
 
-## File Reader Examples
+## FileWriter Examples
 
-### Example - Simple File Read
+### Example - Write and Append to a Text File
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
