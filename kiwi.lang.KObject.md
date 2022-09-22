@@ -1,0 +1,15 @@
+KObject is the building block of Kiwi. Every **User Defined Type (UDT)** must **inherit KObject** in order to work properly with collections and other Kiwi's features.
+
+## How to inherit KObject
+In the following example we create a **Student** User Defined Type (UDT) in which we inherit KObject using the **extends** keyword.
+
+```freebasic
+#include once "kiwi\kiwi.bi"
+
+' In this example we will create an ArrayList that holds Students
+Type Student extends KObject ' Always inherit from KObject for all UDTs
+	firstName as String
+	lastName As String
+	grade as Double
+End Type
+```
