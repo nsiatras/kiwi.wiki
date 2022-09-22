@@ -46,16 +46,20 @@ next
 #include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds Students
-Type student
+Type Student
 	firstName as String
 	lastName as String
 End Type
 
+operator = (a as student, b as student) as Integer
+    return a.firstName = b.firstName AND a.lastName = b.LastName
+end operator
+
 ' Tells FreeBasic, that you want to use an ArrayList with "Student" variables
-MACRO_DefineArrayList(student)
+MACRO_DefineArrayList(Student)
 
 ' Initialize a new ArrayList to hold students
-Dim students as ArrayList(student)
+Dim students as ArrayList(Student)
 
 Dim student1 as student
 student1.firstName = "Nikos"
@@ -71,8 +75,8 @@ print "Students ArrayList contains " & students.size() & " elements"
 print ""
 
 print "Students: "
-for i as Integer = 0 to students.size()-1
-	print "Student " & i & " = " & students.get(i).firstName &" " & students.get(i).lastName 
+for i as Integer = 0 to students.size() - 1
+	print "Student " & i & " = " & students.get(i).firstName & " " & students.get(i).lastName 
 next i
 ```
 
