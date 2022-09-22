@@ -43,13 +43,13 @@ The following example will add "Student", a user defined type, to a Queue and th
 #include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds Students
-Type Student
+Type Student extends KObject
 	firstName as String
 	lastName as String
 End Type
 
 ' Tells FreeBasic, that you want to use a Queue with "Student" variables
-MACRO_DefineQueue(student)
+MACRO_DefineQueue(Student)
 
 ' Initialize a new Queue to hold Students
 Dim studentsQueue as Queue(student)
@@ -68,5 +68,4 @@ while studentsQueue.isEmpty() = false
 	Dim tmp as Student = studentsQueue.poll()
 	print "Student " & tmp.firstName &" " & tmp.lastName &" was in the Queue"
 wend
-
 ```
