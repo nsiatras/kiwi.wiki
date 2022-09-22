@@ -18,11 +18,9 @@ The FileWriter class exists in the **kiwi/io/FileWriter.bi** file.
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
 
-' Initialize a File and a FileReader
+' Initialize a File and a FileWriter
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
-
-' Initialize a File Writer
-Dim myWriter as FileWriter = FileWriter(myFile, Charset.UTF8)
+Dim myWriter as FileWriter = FileWriter(myFile, Charset.UTF8) ' Using UTF-8 Charset
 
 ' The fist line will be written to the text file
 myWriter.write("Hello!" & System.lineSeparator) 
