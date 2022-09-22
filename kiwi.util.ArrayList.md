@@ -156,7 +156,7 @@ The following example will add 3 "Student" type objects to an ArrayList and then
 #include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds Students
-Type student extends KObject ' Always inherit from KObject for all UDTs
+Type Student extends KObject ' Always inherit from KObject for all UDTs
 	firstName as String
 	lastName As String
 	grade as Double
@@ -164,10 +164,10 @@ End Type
 
 ' Define a new ArrayList type that hold's student using the 
 ' macro command "MACRO_DefineArrayList"
-MACRO_DefineArrayList(student)
+MACRO_DefineArrayList(Student)
 
 ' Initialize a new ArrayList to hold students
-Dim studentsList As ArrayList(student)
+Dim studentsList As ArrayList(Student)
 
 Dim student1 As student
 student1.firstName = "Nikos"
