@@ -26,21 +26,34 @@ To use **User Defined Types (UDT)**, you must call the **MACRO_DefineArrayList**
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
-' Initialize a new ArrayList for String elements
-Dim myStringArrayList As ArrayList(String)
+Type Student extends KObject ' Always inherit from KObject for all UDTs
+	firstName as String
+	lastName as String
+End Type
 
-' Add Data To myStringArrayList
-myStringArrayList.add("FreeBasic")
-myStringArrayList.add("Array")
-myStringArrayList.add("List")
+' Tells FreeBasic, that you want to use an ArrayList with "Student" variables
+MACRO_DefineArrayList(Student)
 
-print "ArrayList contains " & myStringArrayList.size() & " elements"
+' Initialize a new ArrayList to hold students
+Dim students as ArrayList(Student)
+
+Dim student1 as student
+student1.firstName = "Nikos"
+student1.lastName = "Siatras"
+students.Add(student1) ' Add student1 to students ArrayList
+
+Dim student2 As student
+student2.firstName = "Elon"
+student2.lastName = "Musk"
+students.Add(student2) ' Add student2 to students ArrayList
+
+print "Students ArrayList contains " & students.size() & " elements"
 print ""
 
-print "Array List Data:"
-for i as Integer = 0 to myStringArrayList.size()-1
-	print "Element " & i &" = " & myStringArrayList.get(i)
-next
+print "Students: "
+for i as Integer = 0 to students.size() - 1
+	print "Student " & i & " = " & students.get(i).firstName & " " & students.get(i).lastName 
+next i
 ```
 
 ## Example - ArrayList with User Defined Types (UDT)
@@ -48,7 +61,7 @@ next
 #include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds Students
-Type Student
+Type Student extends KObject ' Always inherit from KObject for all UDTs
 	firstName as String
 	lastName as String
 End Type
@@ -143,7 +156,7 @@ The following example will add 3 "Student" type objects to an ArrayList and then
 #include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds Students
-Type student
+Type student extends KObject ' Always inherit from KObject for all UDTs
 	firstName as String
 	lastName As String
 	grade as Double
@@ -211,7 +224,7 @@ In order to use the "indexOf" and "contains" functions of an ArrayList holding a
 #include once "kiwi\kiwi.bi"
 
 ' In this example we will create an ArrayList that holds Students
-Type Student
+Type Student extends KObject ' Always inherit from KObject for all UDTs
 	firstName as String
 	lastName as String
 End Type
