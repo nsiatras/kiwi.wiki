@@ -102,9 +102,25 @@ Type myComparator extends Comparator(Double)
 End Type
 
 function myComparator.compare(a as Double, b as Double) as Integer
-	return iif(a>=b, 1, -1) ' Ascending
-	'return iif(a<=b , 1, -1) 'Descending
+	if a = b then
+		return 0
+	else
+		return iif(a>b, 1, -1) ' Ascending
+		'return iif(a<b , 1, -1) 'Descending
+	end if
 end function
+'''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
+
+' Sort the array using the comparator
+myArrayList.sort(myComparator)
+
+' Print the Sorted Data of the ArrayList
+print ""
+print "ArrayList Elements After Sort:"
+for i as Integer = 0 to myArrayList.size()-1
+	print "Element " & i &" = " & myArrayList.get(i)
+next
+
 '''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''''
 
 ' Sort the array using the comparator
