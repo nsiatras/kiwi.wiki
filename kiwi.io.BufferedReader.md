@@ -17,17 +17,14 @@ CAUTION: **Although the following code example explains how to read a Unicode fi
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
 
-' Create an instance of a new File
+' Initialize a File, a charset and a FileReader
 Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
+Dim myCharset as Charset = Charset.forName("utf-8")
+Dim myReader as FileReader = FileReader(myFile, myCharset)
 
-' Initialize the charset to use during file read
-Dim charsetToUse as Charset = Charset.forName("utf-8") 
-
-' Create a FileReader
-Dim reader as FileReader = FileReader(myFile, charsetToUse)
-
-' Create a BufferedReader
-Dim bReader as BufferedReader = BufferedReader(reader)
+' Initialize a BufferedReader. The BufferedReader will be used to
+' read the text file line-by-line
+Dim bReader as BufferedReader = BufferedReader(myReader)
 
 if bReader.OpenStream() = true then
 	while bReader.hasNextLine()
