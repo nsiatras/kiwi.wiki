@@ -14,3 +14,4 @@ Type Student extends KObject ' Always inherit from KObject for all UDTs
     grade as Double
 End Type
 ```
+
