@@ -10,7 +10,7 @@ The building block of Kiwi is the [KObject](https://github.com/nsiatras/kiwi/blo
 
 ' In this example we will create an ArrayList that holds Students
 Type Student extends KObject ' Always inherit from KObject for all UDTs
-  fullName as String
-  grade as Double
+    fullName as String
+    grade as Double
 End Type
 ```
