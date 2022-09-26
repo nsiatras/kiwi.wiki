@@ -8,3 +8,51 @@ A Thread is a thread of execution in a program. FreeBasic allows an application 
 | Thread.**isAlive()** | Returns true if this thread is alive otherwise false. A thread is alive if it has been started and has not yet died. |
 | Thread.**getName()** | Return the Thread's name |
 | Thread.**setName**(newName as String) | Changes the name of this thread to be equal to the argument "newName". |
+
+## Example - Simple Thread Start
+
+The following example code explains how to start a Thread. In order to start a Thread using Kiwi we need to declare a Runnable object. **The Runnable object should be implemented by any Type whose instances are intended to be executed by a thread**. The type must define a method of no arguments called **run()**.
+
+After we declare the Runnable object (runnable1 for our example) we pass a new instance of it to the thread. To start the thread we simply call the Thread.start() method.
+
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\threading.bi" ' Include Kiwi's Threading package
+
+Dim Shared fKeepRunning as Boolean = true
+Dim tmpStr as String
+
+' Declare a new Runnable Object. A threads needs a Runnable
+' in order to start
+Type runnable1 extends Runnable 
+	Declare Sub run()
+End Type
+
+Sub runnable1.run()
+	while (fKeepRunning)
+		print DATE & " " & Time
+		sleep(1000)
+	wend
+	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
+End Sub
+
+' Initialize an new Thread passing the Runnable Object
+Dim thread1 as Thread = Thread(new runnable1())
+thread1.start() ' Start the thread
+sleep(100)
+
+print "Thread 1 is live: " & thread1.isAlive()
+
+' Wait for user input in order to terminate the program.
+' To terminate the program set fKeepRunning = false
+input "", tmpStr
+fKeepRunning = false
+
+' Wait for thread 1 to exit
+print "Waiting for thread to finish..."
+while thread1.isAlive()
+	' Do nothing...
+wend
+
+print "Thread 1 is live: " & thread1.isAlive()
+```
