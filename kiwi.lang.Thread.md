@@ -22,6 +22,9 @@ The following example code creates a new Thread that prints Date and Time every 
 Dim Shared fKeepRunning as Boolean = true
 Dim tmpStr as String
 
+print "Press Enter to exit"
+print ""
+
 ' Declare a new Runnable Object. A threads needs a Runnable
 ' in order to start
 Type runnable1 extends Runnable 
