@@ -11,9 +11,9 @@ A Thread is a thread of execution in a program. FreeBasic allows an application 
 
 ## Example - Simple Thread Start
 
-The following example code explains how to start a Thread. In order to start a Thread using Kiwi we need to declare a Runnable object. **The Runnable object should be implemented by any Type whose instances are intended to be executed by a thread**. The type must define a method of no arguments called **run()**.
+The following example code creates a new Thread that prints Date and Time every 1000ms. The program waits for the user to press any key in order to terminate the thread.
 
-After we declare the Runnable object (runnable1 for our example) we pass a new instance of it to the thread. To start the thread we simply call the Thread.start() method.
+**Keep in mind:** In order to start a Thread using Kiwi we need to **declare a Runnable object**. The Runnable object should be implemented by any Type whose instances are intended to be executed by a thread. The type must define a method of no arguments called **run()**. After we declare the Runnable object (runnable1 for our example) we pass a new instance of it to the thread. To start the thread we simply call the Thread.start() method.
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
