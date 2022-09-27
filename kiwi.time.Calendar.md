@@ -3,9 +3,9 @@ The Calendar object is an abstract class that provides methods for converting be
 ## Calendar Class Methods
 | Method | Description | 
 | ------------- | ------------- |
-|Calendar.**getTime()**| Returns a Date object representing this Calendar's time value .|
-|Calendar.**getTimeInMillis()**| Returns this Calendar's time value in milliseconds.|
-|Calendar.**createTime()**| Creates and return's a DateTime object according to the given time in milliseconds elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC) and the Calendar's TimeZone.|
+|Calendar.**getTime()**| Returns a Date object representing this Calendar's current time value .|
+|Calendar.**getTimeInMillis()**| Returns this Calendar's current time value in milliseconds.|
+|Calendar.**createTime**(timeInUTCMillis as LongInt)| Creates and return's a DateTime object according to the given time in milliseconds elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC) and the Calendar's TimeZone.|
 
 ### Calendar Example
 ```freebasic
