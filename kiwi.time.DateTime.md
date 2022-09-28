@@ -57,12 +57,15 @@ Dim timeStampUTC as LongInt = 1664347239101
 
 ' Add time to timeStampUTC 
 Dim utcTime as DateTime = DateTime(timeStampUTC, 0)
-utcTime.addYears(10)
-utcTime.addDays(5)
-utcTime.addHours(4)
-utcTime.addMinutes(45)
-utcTime.addSeconds(10)
-utcTime.addMilliseconds(20)
 
-print utcTime.toString() ' This prints Sun Oct 03 2032 11:25:49 UTC +0
+utcTime.add(DateTime.YEAR, 10)
+utcTime.add(DateTime.MONTH, 2)
+utcTime.add(DateTime.WEEK, 2)
+utcTime.add(DateTime.DAY, 5)
+utcTime.add(DateTime.HOUR, 4)
+utcTime.add(DateTime.MINUTE, 45)
+utcTime.add(DateTime.SECOND, 10)
+utcTime.add(DateTime.MILLISECOND, 20)
+
+print utcTime.toString() ' This prints Sun Jan 16 2033 11:25:49 UTC +0
 ```
