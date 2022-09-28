@@ -1,1 +1,13 @@
 The RealTime clock object provides methods for getting systemr's time and Timezone. Kiwi's System and time features uses the RealTimeClock in order to provide Date & Time accurately.
+
+## [Function] RealTimeClock.getUTCTimeZone()
+**Return Type:** [Integer](https://documentation.help/FreeBASIC/KeyPgInteger.html)<br>
+**Description:** Returns the system's offset, in hours, from the Coordinated Universal Time (UTC +0)
+**Example Code:**
+```freebasic
+#include once "kiwi\kiwi.bi"
+
+' Print computer's clock timezone
+Dim utcOffset as Integer = RealTimeClock.getUTCTimeZone()
+print "System's Time Zone: UTC " & iif(utcOffset>0 ,"+" & abs(utcOffset) , "-" & abs(utcOffset))
+```
