@@ -7,7 +7,7 @@ The Calendar object provides methods for converting between a specific instant i
 |Calendar.**getTimeInMillis()**| Returns this Calendar's current time value in milliseconds.|
 |Calendar.**createTime**(timeInUTCMillis as LongInt)| Creates and return's a DateTime object according to the given time in milliseconds elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC) and the Calendar's TimeZone.|
 
-## Example - Get Current Date Time using a Calendar
+## Example - Get System's Current Date Time using a Calendar
 The following example code initializes a Calendar using the default time zone and prints the system's current time to console.
  
 ```freebasic
