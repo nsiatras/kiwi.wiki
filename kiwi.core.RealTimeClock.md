@@ -1,0 +1,1 @@
+The RealTime clock object provides methods for getting systemr's time and Timezone. Kiwi's System and time features uses the RealTimeClock in order to provide Date & Time accurately.
