@@ -6,7 +6,7 @@ A basic DateTime example in order to print system's current Date-Time
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\time.bi" 
 
-' Print's system's Date Time
+' Print's system's current Date Time
 Dim dt as DateTime = DateTime(System.currentTimeMillis())
 print dt.toString()
 ```
