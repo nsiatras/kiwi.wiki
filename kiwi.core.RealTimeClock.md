@@ -2,7 +2,8 @@ The RealTime clock object provides methods for getting systemr's time and Timezo
 
 ## [Function] RealTimeClock.getUTCTimeZone()
 **Return Type:** [Integer](https://documentation.help/FreeBASIC/KeyPgInteger.html)<br>
-**Description:** Returns the system's offset, in hours, from the Coordinated Universal Time (UTC +0)
+**Description:** Returns the system's offset, in hours, from the Coordinated Universal Time (UTC +0)<br>
+
 **Example Code:**
 ```freebasic
 #include once "kiwi\kiwi.bi"
