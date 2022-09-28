@@ -1,4 +1,5 @@
-Kiwi's DateTime object represents a specific instant in time, with millisecond precision. It is recommended to initialize DateTime objects using a calendar
+Kiwi's DateTime object represents a specific instant in time, with millisecond precision. <br>
+<b>It is highly recommended to initialize DateTime objects using a Kiwi's [Calendar](https://github.com/nsiatras/kiwi/wiki/kiwi.time.Calendar) object.</b>
 
 ## DateTime Class Methods
 | Method | Description | 
