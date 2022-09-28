@@ -12,3 +12,15 @@ The RealTime clock object provides methods for getting systemr's time and Timezo
 Dim utcOffset as Integer = RealTimeClock.getUTCTimeZone()
 print "System's Time Zone: UTC " & iif(utcOffset>0 ,"+" & abs(utcOffset) , "-" & abs(utcOffset))
 ```
+
+## [Function] RealTimeClock.getUTCTimeZoneTitle()
+**Return Type:** [String](https://documentation.help/FreeBASIC/KeyPgString.html)<br>
+**Description:** Returns the system's Time Zone title<br>
+
+**Example Code:**
+```freebasic
+#include once "kiwi\kiwi.bi"
+
+' Print computer's Time Zone Time
+print RealTimeClock.getUTCTimeZoneTitle()
+```
