@@ -8,13 +8,7 @@ Kiwi's DateTime object represents a specific instant in time, with millisecond p
 |DateTime.**getTime()**|Returns the number of milliseconds since January 1, 1970, 00:00:00 UTC represented by this Date object|
 |DateTime.**getTimeZoneOffset()**|Returns the offset, in hours, between this date instance and the Coordinated Universal Time (UTC).|
 |DateTime.**setTimeZoneOffset**(hours as Integer)|Sets the offset, in hours, between this date instance and the Coordinated Universal Time (UTC)|
-|DateTime.**addYears**(years as Double)| Adds or subtracts the specified amount of time to the given DateTime Object|
-|DateTime.**addMonths**(months as Double)| Adds or subtracts the specified amount of time to the given DateTime Object|
-|DateTime.**addDays**(days as Double)| Adds or subtracts the specified amount of time to the given DateTime Object|
-|DateTime.**addHours**(hours as Double)| Adds or subtracts the specified amount of time to the given DateTime Object|
-|DateTime.**addMinutes**(minutes as Double)| Adds or subtracts the specified amount of time to the given DateTime Object|
-|DateTime.**addSeconds**(second sas Double)| Adds or subtracts the specified amount of time to the given DateTime Object|
-|DateTime.**addMilliseconds**(ms as Double)| Adds or subtracts the specified amount of time to the given DateTime Object|
+|DateTime.**add**(timeField as Integer, amount as Integer)| Adds or subtracts the specified amount of time to the given DateTime Object. The timefield values can be DateTime.YEAR,DateTime.MONTH, DateTime.WEEK, DateTime.DAY, DateTime.HOUR, DateTime.MINUTE, DateTime.SECOND, DateTime.MILLISECOND|
 |DateTime.**toString()**|Converts this DateTime object to a String of the form: ddd mmm yyyy hh:nn:ss. For example "Tue Jul 08 1986 18:30:25"|
 
 ## Example - Print System's Date Time
