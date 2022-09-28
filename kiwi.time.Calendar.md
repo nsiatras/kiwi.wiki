@@ -7,6 +7,22 @@ The Calendar object provides methods for converting between a specific instant i
 |Calendar.**getTimeInMillis()**| Returns this Calendar's current time value in milliseconds.|
 |Calendar.**createTime**(timeInUTCMillis as LongInt)| Creates and return's a DateTime object according to the given time in milliseconds elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC) and the Calendar's TimeZone.|
 
+## Calendar Example
+The following example code initializes a Calendar using the default time zone and prints the system's current time to console.
+ 
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\time.bi" 
+
+' iInitialize a Calendar using the default/system's time zone
+Dim systemCalendar as Calendar = Calendar()
+
+' Initialize a new DateTime,  assign the system's current DateTime 
+' to it and print time to console
+Dim computerTime as DateTime = systemCalendar.getTime()
+print "System's Time: " & computerTime.toString()
+```
+
 ### Calendar Example
 ```freebasic
 #include once "kiwi\kiwi.bi"
