@@ -46,36 +46,32 @@ Dim timeInLondon as DateTime = londonCalendar.getTime()
 print "Date Time in Berlin/Germany is    " & timeInLondon.toString()
 ```
 
-### Calendar - Advanced Example
+### Example- Convert UTC timestamp to DateTime for different TimeZones
+The following code example initializes calendars for different time zones and converts a UTC Timestamp to their Time Zone.
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\time.bi" 
 
-' Print computer's clock timezone
-Dim utcOffset as Integer = RealTimeClock.getUTCTimeZone()
-print "System's Time Zone:     UTC " & iif(utcOffset>0 ,"+" & abs(utcOffset) , "-" & abs(utcOffset))
-print ""
+' The following timestamp is from Wed Sep 28 2022 06:40:39 UTC +0
+Dim timeStampUTC as LongInt = 1664347239101
 
-' Print UTC Time
-Dim utcTime as DateTime = DateTime(System.currentTimeMillis())
-print "UTC Time:               " & utcTime.toString()
+Dim utc0Calendar as Calendar = Calendar(0)
+Dim utcTime as DateTime = utc0Calendar.createTime(timeStampUTC)
+print "Timestamp to UTC +0 TimeZone:         " & utcTime.toString()
 
-' Create a calendar with computer's Time Zone and 
-' print computer's date time
-Dim systemCalendar as Calendar = Calendar(RealTimeClock.getUTCTimeZone())
-Dim computerTime as DateTime = systemCalendar.getTime()
-print "Computer's Time:        " & computerTime.toString()
+' Convert the timeStampUTC to your computer's timezone
+Dim systemCalendar as Calendar = Calendar()
+Dim computerTime as DateTime = systemCalendar.createTime(timeStampUTC)
+print "Timestamp to System's TimeZone:       " & computerTime.toString()
 
-' Create a calendar with Athens/Greece UTC+3 time zone
-' and print date time of Athens/Greece
+' Convert the timeStampUTC to Athens/Greece timezone
 Dim athensGreeceCalendar as Calendar = Calendar(+3) '+3 UTC Time Zone
-Dim timeInGreece as DateTime = athensGreeceCalendar.getTime()
-print "Time in Athens/Greece:  " & timeInGreece.toString()
+Dim timeInGreece as DateTime = athensGreeceCalendar.createTime(timeStampUTC)
+print "Timestamp to Athens/Greece TimeZone:  " & timeInGreece.toString()
 
-' Create a calendar with Berlin/Germany UTC+2 time zone
-' and print date time of Berlin/Germany
+' Convert the timeStampUTC to Berlin/Germany timezone
 Dim londonCalendar as Calendar = Calendar(+2) '+2 UTC Time Zone
-Dim timeInLondon as DateTime = londonCalendar.getTime()
-print "Time in Berlin/Germany: " & timeInLondon.toString()
+Dim timeInLondon as DateTime = londonCalendar.createTime(timeStampUTC)
+print "Timestamp to Berlin/Germany TimeZone: " & timeInLondon.toString()
 ```
