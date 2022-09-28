@@ -9,7 +9,6 @@ Kiwi's DateTime object represents a specific instant in time, with millisecond p
 |DateTime.**setTimeZoneOffset**(hours as Integer)|Sets the offset, in hours, between this date instance and the Coordinated Universal Time (UTC)|
 |DateTime.**toString()**|Converts this DateTime object to a String of the form: ddd mmm yyyy hh:nn:ss. For example "Tue Jul 08 1986 18:30:25"|
 
-
 ## Example - Print System's Date Time
 A basic DateTime example in order to print system's current Date-Time
 ```freebasic
@@ -19,4 +18,23 @@ A basic DateTime example in order to print system's current Date-Time
 ' Print's system's current Date Time
 Dim dt as DateTime = DateTime(System.currentTimeMillis())
 print dt.toString()
+```
+
+## Example - Convert UTC Time to other Time Zone
+The following example will convert a UTC +0 Timestamp to UTC +3 timestamp.
+
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\time.bi" 
+
+' The following timestamp is from Wed Sep 28 2022 06:40:39 UTC +0
+Dim timeStampUTC as LongInt = 1664347239101
+
+' Print the utcTime
+Dim utcTime as DateTime = DateTime(timeStampUTC,0) ' UTC +0
+print utcTime.toString()
+
+' Convert the timeStampUTC to Athens/Greece timezone and print to console
+Dim timeInAthens as DateTime = DateTime(timeStampUTC, 3)' UTC +3
+print timeInAthens.toString()
 ```
