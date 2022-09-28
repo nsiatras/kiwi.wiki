@@ -8,9 +8,7 @@ Kiwi's DateTime object represents a specific instant in time, with millisecond p
 |DateTime.**getTimeZoneOffset()**|Returns the offset, in hours, between this date instance and the Coordinated Universal Time (UTC).|
 |DateTime.**setTimeZoneOffset**(hours as Integer)|Sets the offset, in hours, between this date instance and the Coordinated Universal Time (UTC),|
 
-## DateTime Examples
-
-### Example - Print System's Date Time
+## Example - Print System's Date Time
 A basic DateTime example in order to print system's current Date-Time
 ```freebasic
 #include once "kiwi\kiwi.bi"
