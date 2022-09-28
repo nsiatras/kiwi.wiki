@@ -35,18 +35,19 @@ Dim systemCalendar as Calendar = Calendar()
 Dim computerTime as DateTime = systemCalendar.getTime()
 print "Your computer's Date Time is      " & computerTime.toString()
 
-' Prints  current date time in Athens/Greece
+' Prints current date time in Athens/Greece
 Dim athensGreeceCalendar as Calendar = Calendar(+3) '+3 UTC Time Zone
 Dim timeInGreece as DateTime = athensGreeceCalendar.getTime()
 print "Date Time in Athens/Greece is     " & timeInGreece.toString()
 
-' Prints  current date time in Berlin/Germany
+' Prints current date time in Berlin/Germany
 Dim londonCalendar as Calendar = Calendar(+2) '+2 UTC Time Zone
 Dim timeInLondon as DateTime = londonCalendar.getTime()
 print "Date Time in Berlin/Germany is    " & timeInLondon.toString()
 ```
 
-### Calendar Example
+### Calendar - Advanced Example
+
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\time.bi" 
