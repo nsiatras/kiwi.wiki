@@ -55,9 +55,8 @@ print timeInAthens.toString()
 ' The following timestamp is from Wed Sep 28 2022 06:40:39 UTC +0
 Dim timeStampUTC as LongInt = 1664347239101
 
-' Print the utcTime
+' Add time to timeStampUTC 
 Dim utcTime as DateTime = DateTime(timeStampUTC, 0)
-
 utcTime.addYears(10)
 utcTime.addDays(5)
 utcTime.addHours(4)
