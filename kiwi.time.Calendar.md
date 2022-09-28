@@ -14,7 +14,7 @@ The following example code initializes a Calendar using the default time zone an
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\time.bi" 
 
-' iInitialize a Calendar using the default/system's time zone
+' Initialize a Calendar using the default/system's time zone
 Dim systemCalendar as Calendar = Calendar()
 
 ' Initialize a new DateTime,  assign the system's current DateTime 
