@@ -14,7 +14,7 @@ This is the Charset Type of Kiwi. It exists inside the **kiwi\nio\Charset.bi** f
 |Charset.UTF8| Returns a UTF8 Charset instance |
 
 
-## Charset Example
+## Charset Examples
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
