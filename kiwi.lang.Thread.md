@@ -27,14 +27,11 @@ Type Thread1_Process extends Runnable
 End Type
 
 Sub Thread1_Process.run()
-
 	for i as Integer = 0 to 9
 		print i
 		sleep(1000)
 	next
-	
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
-	
 End Sub
 
 ' Initialize a new runnable object and pass it to a new thread
