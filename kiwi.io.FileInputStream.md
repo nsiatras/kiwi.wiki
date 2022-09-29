@@ -34,9 +34,9 @@ if reader.OpenStream() = true then
 
     Dim byteRead as Integer = reader.read()
     while (byteRead > - 1)
-	byteCounter += 1 
-	fileData(byteCounter) = CAST(Byte, byteRead)
-	byteRead = reader.read()
+		byteCounter += 1 
+		fileData(byteCounter) = CAST(Byte, byteRead)
+		byteRead = reader.read()
     wend
     
     ' Close the Stream
