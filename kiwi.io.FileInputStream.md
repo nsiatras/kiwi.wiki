@@ -1,4 +1,4 @@
-The FileInputStream obtains input bytes from a file in a file system. What files are available depends on the host environment.
+The FileInputStream obtains **input bytes from a file** in a file system. What files are available depends on the host environment.
 
 The FileInputStream class exists in the **kiwi/io/FileInputStream.bi** file.
 
