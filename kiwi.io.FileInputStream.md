@@ -28,15 +28,15 @@ Dim byteCounter as LongInt = 0
 ' Try to open the file
 if reader.OpenStream() = true then
 
-	' Create an array to hold file bytes
-	' Caution: This array has to be declared as Ubyte
-	Dim fileData(myFile.getSize()) as UByte
+    ' Create an array to hold file bytes
+    ' Caution: This array has to be declared as Ubyte
+    Dim fileData(myFile.getSize()) as UByte
 
     Dim byteRead as Integer = reader.read()
     while (byteRead > - 1)
-		byteCounter += 1 
-		fileData(byteCounter) = CAST(Byte, byteRead)
-		byteRead = reader.read()
+	byteCounter += 1 
+	fileData(byteCounter) = CAST(Byte, byteRead)
+	byteRead = reader.read()
     wend
     
     ' Close the File
@@ -45,6 +45,5 @@ if reader.OpenStream() = true then
     print "Total bytes read: " & byteCounter
 else
     print "Unable to open the file!"
-end if  
-
+end if 
 ```
