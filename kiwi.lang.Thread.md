@@ -12,7 +12,10 @@ A Thread is a thread of execution in a program. FreeBasic allows an application 
 ## Thread Examples
 
 ### Example - Simple Thread Start
-The following example code starts a thread and keeps the program running until the thread finishes
+The following example code starts a thread and keeps the program running until the thread finishes.<br>
+
+**Keep in mind:** In order to start a Thread using Kiwi we need to **declare a Runnable object**. The Runnable object should be implemented by any Type whose instances are intended to be executed by a thread. The type must define a method of no arguments called **run()**. After we declare the Runnable object (runnable1 for our example) we pass a new instance of it to the thread. To start the thread we simply call the Thread.start() method.
+
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\threading.bi" ' Include Kiwi's Threading package
@@ -48,15 +51,14 @@ while(thread1.isAlive() = true)
 wend
 ```
 
-### Example - Simple Thread Start
+### Example - Simple Thread Showing Time
 
 The following example code creates a new Thread that prints Date and Time every 1000ms. The program waits for the user to press any key in order to terminate the thread.
-
-**Keep in mind:** In order to start a Thread using Kiwi we need to **declare a Runnable object**. The Runnable object should be implemented by any Type whose instances are intended to be executed by a thread. The type must define a method of no arguments called **run()**. After we declare the Runnable object (runnable1 for our example) we pass a new instance of it to the thread. To start the thread we simply call the Thread.start() method.
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\threading.bi" ' Include Kiwi's Threading package
+#include once "kiwi\time.bi" ' Include Kiwi's Threading package
 
 Dim Shared fKeepRunning as Boolean = true
 Dim tmpStr as String
@@ -71,8 +73,9 @@ Type Thread1_Process extends Runnable
 End Type
 
 Sub Thread1_Process.run()
+	Dim cal as Calendar = Calendar()
 	while (fKeepRunning)
-		print "Hello from Thread #1"
+		print cal.getTime().toString() 
 		sleep(1000)
 	wend
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
