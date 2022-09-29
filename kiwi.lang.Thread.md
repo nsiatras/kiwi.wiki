@@ -27,11 +27,11 @@ print ""
 
 ' Declare a new Runnable Object. A threads needs a Runnable
 ' in order to start
-Type runnable1 extends Runnable 
+Type Thread1_Process extends Runnable 
 	Declare Sub run()
 End Type
 
-Sub runnable1.run()
+Sub Thread1_Process.run()
 	while (fKeepRunning)
 		print DATE & " " & Time
 		sleep(1000)
@@ -39,10 +39,14 @@ Sub runnable1.run()
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
 End Sub
 
-' Initialize an new Thread passing the Runnable Object
-Dim thread1 as Thread = Thread(new runnable1())
+' Initialize a new runnable object and pass it to a new thread
+Dim runnable1 as Thread1_Process
+Dim thread1 as Thread = Thread(runnable1)
 thread1.start() ' Start the thread
-sleep(100)
+
+while(thread1.isAlive() = false)
+	' Wait for thread to start
+wend
 
 print "Thread 1 is live: " & thread1.isAlive()
 
@@ -54,7 +58,7 @@ fKeepRunning = false
 ' Wait for thread 1 to exit
 print "Waiting for thread to finish..."
 while thread1.isAlive()
-	' Do nothing...
+	' Wait for thread to finish
 wend
 
 print "Thread 1 is live: " & thread1.isAlive()
