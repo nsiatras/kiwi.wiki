@@ -14,7 +14,7 @@ The FileInputStream class exists in the **kiwi/io/FileInputStream.bi** file.
 ## FileInputStream Examples
 
 ### Example - Read a file into a Byte array
-The following example code will read a file byte-by-byte into a Byte array.
+The following example code will reads a file byte-by-byte into a Byte array.
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
