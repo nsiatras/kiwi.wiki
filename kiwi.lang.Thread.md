@@ -33,7 +33,7 @@ End Type
 
 Sub Thread1_Process.run()
 	while (fKeepRunning)
-		print DATE & " " & Time
+		print "Hello from Thread #1"
 		sleep(1000)
 	wend
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
