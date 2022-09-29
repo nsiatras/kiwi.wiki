@@ -9,7 +9,7 @@ The FileInputStream class exists in the **kiwi/io/FileInputStream.bi** file.
 | FileInputStream .**OpenStream()**| Opens a file Input Stream and returns true if file exists and can be read |
 | FileInputStream .**CloseStream()**| Closes the file Input Stream |
 | FileInputStream .**read()**| Reads a single byte. Returns the byte read, or -1 if the end of the stream has been reached |
-| FileInputStream .**readAllBytes()**| Reads all file bytes into the given byte array. **Introduced in Kiwi 1.0.2** |
+| FileInputStream .**readAllBytes**(dataArray() as UByte)| Reads all file bytes into the given byte array. **Introduced in Kiwi 1.0.2** |
 | FileInputStream .**reset()**| Resets the stream and the file can be readed again.|
 
 ## FileInputStream Examples
