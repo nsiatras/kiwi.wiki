@@ -9,11 +9,33 @@ The FileInputStream class exists in the **kiwi/io/FileInputStream.bi** file.
 | FileInputStream .**OpenStream()**| Opens a file Input Stream and returns true if file exists and can be read |
 | FileInputStream .**CloseStream()**| Closes the file Input Stream |
 | FileInputStream .**read()**| Reads a single byte. Returns the byte read, or -1 if the end of the stream has been reached |
+| FileInputStream .**readAllBytes()**| Reads all file bytes into the given byte array. **Introduced in Kiwi 1.0.2** |
 | FileInputStream .**reset()**| Resets the stream and the file can be readed again.|
 
 ## FileInputStream Examples
 
-### Example - Read a file into a Byte array
+### Example - Read all file data
+The following example uses the FileInputStream.readAllBytes() method to read all file bytes and push them into an array.<br>
+The FileInputStream.readAllBytes() is the fastest method to load binary into RAM.
+
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\io.bi" ' Include Kiwi's IO package
+
+' Initialize a file and a FileInput stream
+Dim myFile as File = File("C:\Users\nsiat\Desktop\MyFile.zip")
+Dim reader as FileInputStream = FileInputStream(myFile) 
+
+' Declare a UByte array to push the file bytes
+Dim As UByte dataArray() 
+
+' Ask FileInputStream to push all file bytes into dataArray() 
+reader.readAllBytes(dataArray()) 
+
+print "Total bytes read: " & ubound(dataArray)+1
+```
+
+### Example - Read a file Byte-by-Byte
 The following example code will reads a file byte-by-byte into a Byte array.
 ```freebasic
 #include once "kiwi\kiwi.bi"
