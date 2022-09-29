@@ -11,7 +11,10 @@ Kiwi's DateTime object represents a specific instant in time, with millisecond p
 |DateTime.**add**(timeField as Integer, amount as Integer)| Adds or subtracts the specified amount of time to the given DateTime Object. The timefield values can be DateTime.YEAR,DateTime.MONTH, DateTime.WEEK, DateTime.DAY, DateTime.HOUR, DateTime.MINUTE, DateTime.SECOND, DateTime.MILLISECOND|
 |DateTime.**toString()**|Converts this DateTime object to a String of the form: ddd mmm yyyy hh:nn:ss. For example "Tue Jul 08 1986 18:30:25"|
 
-## Example - Print System's Date Time
+## DateTime Examples
+The following simple examples will try to explain the use of Kiwi's DateTime object
+
+### Example - Print System's Date Time
 A basic DateTime example in order to print system's current Date-Time
 ```freebasic
 #include once "kiwi\kiwi.bi"
@@ -22,7 +25,7 @@ Dim dt as DateTime = DateTime(System.currentTimeMillis())
 print dt.toString()
 ```
 
-## Example - Convert UTC Time to other Time Zone
+### Example - Convert UTC Time to other Time Zone
 The following example will convert a UTC +0 Timestamp to UTC +3 timestamp.
 
 ```freebasic
@@ -41,7 +44,7 @@ Dim timeInAthens as DateTime = DateTime(timeStampUTC, 3)' UTC +3
 print timeInAthens.toString()
 ```
 
-## Example - Add and Substract specified Time amount from DateTime
+### Example - Add and Substract specified Time amount from DateTime
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\time.bi" 
