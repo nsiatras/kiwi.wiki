@@ -1,5 +1,8 @@
 Comparator is a comparison function, which imposes a total ordering onsome collection of objects.  Comparators can be passed to a sort method such as Collections.sort, Arrays.sort(Object[],Comparator) etc.
 
+If you are looking for example code on how to sort an ArrayList using a comparator then visit the following link<br>
+https://github.com/nsiatras/kiwi/wiki/kiwi.util.ArrayList#example---how-to-sort-an-arraylist-holding-standard-type-values
+
 ## How to sort an Array using a Comparator
 The following example will sort an Array holding 10 random double values.
 ```freebasic
