@@ -1,14 +1,3 @@
-## [Function] System.currentTimeSeconds()
-**Return Type:** [Long](https://documentation.help/FreeBASIC/KeyPgLong.html)<br>
-**Description:** Returns the number of **seconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
-
-**Example Code:**
-```freebasic
-#include once "kiwi\lang\System.bi"
-
-print System.currentTimeSeconds()
-```
-
 ## [Function] System.currentTimeMillis()
 **Return Type:** [LongInt](https://documentation.help/FreeBASIC/LongInt.html)<br>
 **Description:** Returns the number of **milliseconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
@@ -18,6 +7,17 @@ print System.currentTimeSeconds()
 #include once "kiwi\kiwi.bi"
 
 print System.currentTimeMillis()
+```
+
+## [Function] System.unixTime()
+**Return Type:** [Long](https://documentation.help/FreeBASIC/KeyPgLong.html)<br>
+**Description:** Returns the number of **seconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
+
+**Example Code:**
+```freebasic
+#include once "kiwi\lang\System.bi"
+
+print System.unixTime()
 ```
 
 ## [Function] System.lineSeparator()
