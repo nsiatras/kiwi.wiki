@@ -25,7 +25,7 @@ Dim reader as FileInputStream = FileInputStream(myFile)
 
 Dim byteCounter as LongInt = 0
 
-' Try to open the file
+' Try to open the Stream
 if reader.OpenStream() = true then
 
     ' Create an array to hold file bytes
@@ -39,7 +39,7 @@ if reader.OpenStream() = true then
 	byteRead = reader.read()
     wend
     
-    ' Close the File
+    ' Close the Stream
     reader.CloseStream()
     
     print "Total bytes read: " & byteCounter
