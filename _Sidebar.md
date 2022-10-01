@@ -1,7 +1,7 @@
 [Home](https://github.com/nsiatras/kiwi/wiki)
 
 ### Kiwi.DB
-* MySQL Connection - Coming to v1.0.2
+* MySQL/MariaDB - Coming to v1.0.2
 
 ### Kiwi.IO
 * [BufferedReader](https://github.com/nsiatras/kiwi/wiki/kiwi.io.BufferedReader)
