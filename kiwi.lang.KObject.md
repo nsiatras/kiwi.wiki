@@ -19,5 +19,7 @@ End Type
 ## KObject Class Methods
 | Method | Description | 
 | ------------- | ------------- |
+| KObject.**wait()**| Causes the current thread to wait until it is awakened, typically by being notified or interrupted.|
+| KObject.**notify()**| Wakes up a single thread that is waiting on this object's monitor. If any threads are waiting on this object, one of them is chosen to be awakened. The choice is arbitrary and occurs at the discretion of the implementation. A thread waits on an object's monitor by calling one of the wait methods.|
 | KObject.**toString()**| Returns a string representation of this KObject.|
 | KObject.**getUniqueID()**| Returns a unique Integer ID of this KObject|
