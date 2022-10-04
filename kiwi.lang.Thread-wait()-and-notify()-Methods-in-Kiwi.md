@@ -5,10 +5,21 @@ And we'll develop a simple application where we'll deal with concurrency issues,
 
 ## Thread Synchronization in Kiwi
 In a multithreaded environment, multiple threads might try to modify the same resource. Not managing threads properly will of course lead to consistency issues. One tool we can use to coordinate actions of multiple threads in Kiwi is guarded blocks. Such blocks keep a check for a particular condition before resuming the execution.
+
+```mermaid
+graph TD;
+    Thread1 --> KObject.wait;
+    KObject.wait --> continue;
+    
+    Thread2 --> KObject.notify;
+```
+
 With that in mind, we'll make use of the following:
+
 
 * [KObject.wait()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectwait) to suspend a thread
 * [KObject.notify()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectnotify) to wake a thread up
+Here is a simple flow chart:
 
 ## Thread Synchronization Example
 The following example s**ynchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the fWaitForThreadToFinish KObject.
