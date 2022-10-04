@@ -19,7 +19,6 @@ With that in mind, we'll make use of the following:
 
 * [KObject.wait()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectwait) to suspend a thread
 * [KObject.notify()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectnotify) to wake a thread up
-Here is a simple flow chart:
 
 ## Thread Synchronization Example
 The following example s**ynchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the fWaitForThreadToFinish KObject.
