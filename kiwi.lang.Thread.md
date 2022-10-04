@@ -71,7 +71,9 @@ Type Thread1_Process extends Runnable
 End Type
 
 Sub Thread1_Process.run()
-	fWaitForThreadToStart.notify()
+
+	fWaitForThreadToStart.notify() ' Notify fWaitForThreadToStart
+	
 	Dim cal as Calendar = Calendar()
 	while (fKeepRunning)
 		Dim dtNow as DateTime = cal.getTime()
@@ -79,7 +81,9 @@ Sub Thread1_Process.run()
 		Thread.pause(1000)
 	wend
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
-	fWaitForThreadToFinish.notify()
+	
+	fWaitForThreadToFinish.notify() ' Notify fWaitForThreadToFinish
+	 
 End Sub
 
 ' Initialize a new runnable object and pass it to a new thread
