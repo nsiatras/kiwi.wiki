@@ -33,11 +33,9 @@ Sub Thread1_Process.run()
     fWaitForThreadToFinish.notify()
 End Sub
 
-
-
 Dim runnable1 as Thread1_Process
 Dim thread1 as Thread = Thread(runnable1, "My Thread")
-thread1.start() ' Start Thread1
+thread1.start() ' Start thread1
 
 ' Wait for fWaitForThreadToFinish to get notified
 fWaitForThreadToFinish.wait()
