@@ -20,8 +20,7 @@ The following example code starts a thread and keeps the program running until t
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
-' Declare a new Runnable Object. A threads needs a Runnable
-' in order to start
+' Declare a new Runnable Object. Every thread needs a Runnable
 Type Thread1_Process extends Runnable 
 	Declare Sub run()
 End Type
