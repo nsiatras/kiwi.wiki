@@ -9,4 +9,4 @@ With that in mind, we'll make use of the following:
 
 * [KObject.wait()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject) to suspend a thread
 * [KObject.notify()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject) to wake a thread up
-<br>
+
