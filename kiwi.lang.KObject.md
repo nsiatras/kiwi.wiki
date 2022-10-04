@@ -34,7 +34,7 @@ function KObject.toString() as String
 ```
 Returns a string representation of this KObject.
 
-### KObject.getUniqueID()
+## KObject.getUniqueID()
 ### Description
 ```freebasic
 function KObject.getUniqueID() as UInteger
