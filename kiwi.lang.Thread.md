@@ -4,6 +4,7 @@ A Thread is a thread of execution in a program. Kiwi allows an application to ha
 | Method | Description | 
 | ------------- | ------------- |
 | Thread.**start()** | Causes this thread to begin execution |
+| Thread.**pause**(ms as Long) | Causes the currently executing thread to sleep (temporarily cease execution) for the specified number of milliseconds, subject to the precision and accuracy of system timers and schedulers. The thread does not lose ownership of any monitors. |
 | Thread.**run()** | If this thread was constructed using a separate Runnable run object, then that Runnable object's run method is called otherwise, this method does nothing and returns. |
 | Thread.**isAlive()** | Returns true if this thread is alive otherwise false. A thread is alive if it has been started and has not yet died. |
 | Thread.**getName()** | Return the Thread's name |
