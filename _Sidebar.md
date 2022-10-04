@@ -16,6 +16,7 @@
 * [StringUtils](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.StringUtils)
 * [System](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.System)
 * [Thread](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.Thread)
+* * [wait() & notify() methods](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.Thread-wait()-and-notify()-Methods-in-Kiwi)
 
 ### Kiwi.time
 * [DateTime](https://github.com/nsiatras/kiwi/wiki/kiwi.time.DateTime)
