@@ -90,7 +90,6 @@ Dim runnable1 as Thread1_Process
 Dim thread1 as Thread = Thread(runnable1, "Thread #1")
 thread1.start() ' Start the thread
 
-
 ' Wait for thread to start
 fWaitForThreadToStart.wait()
 print "Thread 1 is live: " & thread1.isAlive()
