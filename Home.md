@@ -33,9 +33,3 @@ Learning a new framework can be difficult.  To smooth your transition, we've att
 * [Comparator](https://github.com/nsiatras/kiwi/wiki/kiwi.util.Comparator)
 * HashMap - Coming to v1.0.2
 * [Queue](https://github.com/nsiatras/kiwi/wiki/kiwi.util.Queue)
-
-Threads allows a program to operate more efficiently by doing multiple things at the same time. Threads can be used to perform complicated tasks in the background without interrupting the main program. Kiwi allows an application to have multiple threads of execution running concurrently on all platforms except DOS.
-
-## Threads
-
-Threads allows a program to operate more efficiently by doing multiple things at the same time. Threads can be used to perform complicated tasks in the background without interrupting the main program. Kiwi allows an application to have multiple threads of execution running concurrently on all platforms except DOS.
