@@ -19,7 +19,6 @@ The following example code starts a thread and keeps the program running until t
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
-#include once "kiwi\threading.bi" ' Include Kiwi's Threading package
 
 ' Declare a new Runnable Object. A threads needs a Runnable
 ' in order to start
@@ -30,7 +29,7 @@ End Type
 Sub Thread1_Process.run()
 	for i as Integer = 0 to 9
 		print i
-		sleep(1000)
+		Thread.pause(1000)
 	next
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
 End Sub
@@ -55,10 +54,10 @@ The following example code creates a new Thread that prints Date and Time every 
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
-#include once "kiwi\threading.bi" ' Include Kiwi's Threading package
-#include once "kiwi\time.bi" ' Include Kiwi's Threading package
 
 Dim Shared fKeepRunning as Boolean = true
+Dim Shared fWaitForThreadToStart as KObject
+Dim Shared fWaitForThreadToFinish as KObject
 Dim tmpStr as String
 
 print "Press Enter to exit"
@@ -71,23 +70,23 @@ Type Thread1_Process extends Runnable
 End Type
 
 Sub Thread1_Process.run()
-	Dim cal as Calendar = Calendar()
+	fWaitForThreadToStart.notify()
 	while (fKeepRunning)
-		print cal.getTime().toString() 
-		sleep(1000)
+		print "Time at thread " & Thread.currentThread().getName() & " is " & time
+		Thread.pause(1000)
 	wend
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
+	fWaitForThreadToFinish.notify()
 End Sub
 
 ' Initialize a new runnable object and pass it to a new thread
 Dim runnable1 as Thread1_Process
-Dim thread1 as Thread = Thread(runnable1)
+Dim thread1 as Thread = Thread(runnable1, "Thread #1")
 thread1.start() ' Start the thread
 
-while(thread1.isAlive() = false)
-	' Wait for thread to start
-wend
 
+' Wait for thread to start
+fWaitForThreadToStart.wait()
 print "Thread 1 is live: " & thread1.isAlive()
 
 ' Wait for user input in order to terminate the program.
@@ -97,9 +96,5 @@ fKeepRunning = false
 
 ' Wait for thread 1 to exit
 print "Waiting for thread to finish..."
-while thread1.isAlive()
-	' Wait for thread to finish
-wend
-
-print "Thread 1 is live: " & thread1.isAlive()
+fWaitForThreadToFinish.wait()
 ```
