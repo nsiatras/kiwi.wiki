@@ -11,7 +11,7 @@ With that in mind, we'll make use of the following:
 * [KObject.notify()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectnotify) to wake a thread up
 
 ## Thread Synchronization Example
-The following example synchronizes 2 threads, the program's main thread and "My Thread". The program's main thread will wait for "My Thread" to finish. This "wait until method" is achived using the wait() and notify() methods of the fWaitForThreadToFinish KObject.
+The following example s**ynchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the fWaitForThreadToFinish KObject.
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
