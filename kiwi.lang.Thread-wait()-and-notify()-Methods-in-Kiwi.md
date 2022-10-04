@@ -11,10 +11,12 @@ With that in mind, we'll make use of the following:
 * [KObject.notify()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject) to wake a thread up
 
 # Thread Synchronization Example
+The following example synchronizes 2 threads, the program's main thread and "My Thread". The program's main thread will wait for "My Thread" to finish. This "wait until method" is achived using the wait() and notify() methods of the fWaitForThreadToFinish KObject.
+
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
-Dim Shared fLockObject as KObject
+Dim Shared fWaitForThreadToFinish as KObject
 
 Type Thread1_Process extends Runnable 
     public:
@@ -22,35 +24,22 @@ Type Thread1_Process extends Runnable
 End Type
 
 Sub Thread1_Process.run()
-    while(true)
-        fLockObject.wait()
-        print "Wake:" & Thread.currentThread().getName()
-    wend
+	for i as Integer = 1 to 10
+        print Thread.currentThread().getName() & " " & i
+        Thread.pause(1000)
+    next
+    
+    ' Notify fWaitForThreadToFinish
+    fWaitForThreadToFinish.notify()
 End Sub
 
-Type Thread2_Process extends Runnable 
-    public:
-        Declare Sub run()
-End Type
 
-Sub Thread2_Process.run()
-    while(true)
-        sleep(1000,1)    
-        print "Sleep:" & Thread.currentThread().getName()
-        fLockObject.notify()
-    wend
-End Sub
 
 Dim runnable1 as Thread1_Process
-Dim thread1 as Thread = Thread(runnable1,"Thread 1")
+Dim thread1 as Thread = Thread(runnable1, "My Thread")
 thread1.start() ' Start Thread1
 
-Dim runnable2 as Thread2_Process
-Dim thread2 as Thread = Thread(runnable2,"Thread 2")
-thread2.start() ' Start Thread2
-
-' Wait for user input to exit
-sleep()
-
+' Wait for fWaitForThreadToFinish to get notified
+fWaitForThreadToFinish.wait()
 ```
 
