@@ -14,28 +14,24 @@ End Type
 KObject exists in **kiwi\lang\KObject.bi** file
 
 ## KObject.wait()
-### Description: 
 ```freebasic
 sub KObject.wait()
 ```
 Causes the current thread to wait until it is awakened, typically by being notified or interrupted.
 
 ## KObject.notify()
-### Description: 
 ```freebasic
 sub KObject.notify()
 ```
 Wakes up a single thread that is waiting on this object's monitor. If any threads are waiting on this object, one of them is chosen to be awakened. The choice is arbitrary and occurs at the discretion of the implementation. A thread waits on an object's monitor by calling one of the wait methods.
 
 ## KObject.toString()
-### Description
 ```freebasic
 function KObject.toString() as String
 ```
 Returns a string representation of this KObject.
 
 ## KObject.getUniqueID()
-### Description
 ```freebasic
 function KObject.getUniqueID() as UInteger
 ```
