@@ -35,7 +35,7 @@ Type Thread1_Process extends Runnable
 End Type
 
 Sub Thread1_Process.run()
-	for i as Integer = 1 to 10
+    for i as Integer = 1 to 10
         print Thread.currentThread().getName() & " " & i
         Thread.pause(1000)
     next
