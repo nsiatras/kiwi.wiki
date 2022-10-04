@@ -54,6 +54,7 @@ The following example code creates a new Thread that prints Date and Time every 
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
+#include once "kiwi\time.bi"
 
 Dim Shared fKeepRunning as Boolean = true
 Dim Shared fWaitForThreadToStart as KObject
@@ -71,8 +72,10 @@ End Type
 
 Sub Thread1_Process.run()
 	fWaitForThreadToStart.notify()
+	Dim cal as Calendar = Calendar()
 	while (fKeepRunning)
-		print "Time at thread " & Thread.currentThread().getName() & " is " & time
+		Dim dtNow as DateTime = cal.getTime()
+		print "Time at thread " & Thread.currentThread().getName() & " is " & dtNow.toString()
 		Thread.pause(1000)
 	wend
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
