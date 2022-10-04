@@ -8,10 +8,10 @@ In a multithreaded environment, multiple threads might try to modify the same re
 
 ```mermaid
 graph TD;
-    Thread1 --> KObject.wait;
-    KObject.wait --> continue;
+    Thread1(Thread #1) --> KObject.wait(<b>KObject.wait</b><br><i>Thread pauses until an <br>other thread calls</i> <b>KObject.notify</b>);
+    KObject.wait --> Continue(Thread continues...);
     
-    Thread2 --> KObject.notify;
+    Thread2(Thread #2)--> KObject.notify;
 ```
 
 With that in mind, we'll make use of the following:
