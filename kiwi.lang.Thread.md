@@ -1,6 +1,6 @@
-A Thread is a thread of execution in a program. Kiwi allows an application to have multiple threads of execution running concurrently on all platforms except DOS.
-
 # Thread 
+
+A Thread is a thread of execution in a program. Kiwi allows an application to have multiple threads of execution running concurrently on all platforms except DOS.
 
 ## Thread.start()
 ```freebasic
