@@ -11,7 +11,7 @@ wait() method is a part of [KObject class](https://github.com/nsiatras/kiwi/wiki
 ### notify() Method
 The notify() method is defined in the [KObject class](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject). It’s used to wake up any thread that’s waiting for an object, and these threads then begins execution.
 
-## Thread Synchronization in Kiwi
+# Thread Synchronization in Kiwi
 In a multithreaded environment, multiple threads might try to modify the same resource. Not managing threads properly will of course lead to consistency issues. One tool we can use to coordinate actions of multiple threads in Kiwi is guarded blocks. Such blocks keep a check for a particular condition before resuming the execution.
 
 With that in mind, we'll make use of the following:
@@ -26,7 +26,7 @@ graph TD;
     Thread2(Thread #2)--> KObject.notify;
 ```
 
-## Thread Synchronization Example
+# Thread Synchronization Example
 The following example **synchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the **fWaitForThreadToFinish KObject**.
 
 ```freebasic
