@@ -3,6 +3,14 @@ BufferedReader reads text from a character-input stream, buffering characters so
 
 CAUTION: **Although the following code example explains how to read a Unicode file, BufferedReader does not currently support Unicode text files.**
 
+## Constructor
+```freebasic 
+constructor(byref reader as InputStreamReader)
+```
+Creates a new BufferedReader instance
+@param reader is the input reader to use with this buffered reader
+
+
 ## BufferedReader.OpenStream() 
 ```freebasic
 function BufferedReader.OpenStream() as Boolean
