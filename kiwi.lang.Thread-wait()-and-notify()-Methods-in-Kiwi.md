@@ -2,17 +2,21 @@
 In this tutorial, we'll look at one of the most fundamental mechanisms in Kiwi — thread synchronization.
 We'll first discuss some essential concurrency-related terms and methodologies. And we'll develop a simple application where we'll deal with concurrency issues, with the goal of better understanding wait() and notify().
 
-## wait() and notify() methods
+# wait() and notify() methods
 The wait() and notify() are methods of the [KObject class](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject). They were introduced to part ways with polling, which is the process of repeatedly checking for a condition to be fulfilled. Polling wastes CPU resources considerably, hence it is not preferred.
 
 ### wait() Method
-wait() method is a part of kiwi.lang.KObject class. When wait() method is called, the calling thread stops its execution until notify() method is invoked by some other Thread.
+wait() method is a part of [KObject class](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject). When wait() method is called, the calling thread stops its execution until notify() method is invoked by some other Thread.
 
 ### notify() Method
-The notify() method is defined in the KObject class, which is Kiwi's top-level class. It’s used to wake up only one thread that’s waiting for an object, and that thread then begins execution. The thread class notify() method is used to wake up a single thread.
+The notify() method is defined in the [KObject class](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject). It’s used to wake up any thread that’s waiting for an object, and these threads then begins execution.
 
 ## Thread Synchronization in Kiwi
 In a multithreaded environment, multiple threads might try to modify the same resource. Not managing threads properly will of course lead to consistency issues. One tool we can use to coordinate actions of multiple threads in Kiwi is guarded blocks. Such blocks keep a check for a particular condition before resuming the execution.
+
+With that in mind, we'll make use of the following:
+* [KObject.wait()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectwait) to suspend a thread
+* [KObject.notify()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectnotify) to wake a thread up
 
 ```mermaid
 graph TD;
@@ -22,14 +26,10 @@ graph TD;
     Thread2(Thread #2)--> KObject.notify;
 ```
 
-With that in mind, we'll make use of the following:
 
-
-* [KObject.wait()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectwait) to suspend a thread
-* [KObject.notify()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject#kobjectnotify) to wake a thread up
 
 ## Thread Synchronization Example
-The following example s**ynchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the fWaitForThreadToFinish KObject.
+The following example s**ynchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the **fWaitForThreadToFinish KObject**.
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
