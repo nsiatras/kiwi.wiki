@@ -29,7 +29,7 @@ graph TD;
 
 
 ## Thread Synchronization Example
-The following example s**ynchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the **fWaitForThreadToFinish KObject**.
+The following example **synchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the **fWaitForThreadToFinish KObject**.
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
