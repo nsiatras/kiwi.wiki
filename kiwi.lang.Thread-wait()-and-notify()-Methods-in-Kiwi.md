@@ -1,6 +1,6 @@
 # Overview
 In this tutorial, we'll look at one of the most fundamental mechanisms in Kiwi — thread synchronization.
-We'll first discuss some essential concurrency-related terms and methodologies. And we'll develop a simple application where we'll deal with concurrency issues, with the goal of better understanding wait() and notify().
+We'll first discuss some essential concurrency-related terms and methodologies and we'll develop a simple application where we'll deal with thread synchronization issues, with the goal of better understanding wait() and notify() methods.
 
 # wait() and notify() methods
 The wait() and notify() are methods of the [KObject class](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.KObject). They were introduced to part ways with polling, which is the process of repeatedly checking for a condition to be fulfilled. Polling wastes CPU resources considerably, hence it is not preferred.
