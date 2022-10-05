@@ -1,25 +1,31 @@
+# File
 The File class is an abstract representation of file and directory pathnames. Kiwi's File type can be found under **kiwi/io/File.bi** path
 
-## File Class Methods
+## File.isFile
+```freebasic
+function File.isFile() as Boolean
+```
+Tests whether the file denoted by this abstract pathname is a normal file.<br>
+@return true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false
 
-| Method | Description | 
-| ------------- | ------------- |
-| File.**isFile()**| Returns true if and only if the file denoted by this abstract pathname exists and is a normal file, otherwise return false|
-| File.**isDirectory()**| Returns true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false|
-| File.**exists()**| Returns true if and only if the file or directory denoted by this abstract pathname exists.|
-| File.**canRead()**| Returns true if the application can read the file denoted by this abstract pathname.|
-| File.**canWrite()**|  Returns true if the application can write the file denoted by this abstract pathname.|
-| File.**createNewFile()**| Atomically creates a new, empty file named by this abstract pathname if and only if a file with this name does not yet exist.|
-| File.**deleteFile()**| Deletes the file or directory denoted by this abstract pathname.|
-| File.**listFiles**(files() as File)| Returns an array of Files contained in the directory denoted by this |
-| File.**setPathName(pathname as String)**| Sets the abstract pathname of this File instance|
-| File.**getPath()**| Converts abstract pathname into a pathname string and returns it.|
-| File.**getSize()**| Returns the size of a file (in bytes)|
-| File.**pathSeparator**| The system-dependent path-separator character, represented as a string for convenience.
+## File.isDirectory
+```freebasic
+function File.isFile() as Boolean
+```
+Tests whether the file denoted by this abstract pathname is a normal directory.
+@return true if and only if the file denoted by this abstract pathname exists and is a directory, otherwise return false
 
-## File Examples
+## File.exists
+```freebasic
+function File.exists() as Boolean
+```
+Tests whether the file or directory denoted by this abstract pathname exists. Returns true if and only if the file or directory denoted by this abstract pathname exists.
+@return true if and only if the file denoted by this abstract pathname exists, otherwise return false
 
-### Simple File Declaration
+
+# File Examples
+
+## Simple File Declaration
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -31,7 +37,7 @@ Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 print "File exists: " & myFile.exists()
 ```
 
-### Create a new File
+## Create a new File
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -47,7 +53,7 @@ else
 end if
 ```
 
-### Delete a File
+## Delete a File
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -67,7 +73,7 @@ else
 end if
 ```
 
-### Check if Path leads to a File or a Directory
+## Check if Path leads to a File or a Directory
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -86,7 +92,7 @@ if myFile.isDirectory() then
 end if
 ```
 
-### List Files inside a directory
+## List Files inside a directory
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
