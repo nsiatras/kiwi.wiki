@@ -1,7 +1,6 @@
 StringUtils type contains methods for performing basic String functions.
 
-## [Sub] StringUtils.Split()
-**Declaration:** 
+## StringUtils.Split()
 ```freebasic 
 Sub StringUtils.Split(byref stringToSplit as const String, byref delimeter as const String, result() as String)
 ```
@@ -23,8 +22,7 @@ for i as Integer = 0 to ubound(fSplitParts)
 next
 ```
 
-## [Function] StringUtils.Join
-**Declaration:** 
+## StringUtils.Join
 ```freebasic 
 Function StringUtils.Join(stringArray() As Const String, Byref delimiter As String) As String
 ```
