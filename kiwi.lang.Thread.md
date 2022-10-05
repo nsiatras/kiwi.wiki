@@ -46,6 +46,12 @@ static function Thread.currentThread() byref as Thread
 ```
 Returns the current thread instance
 
+Example:
+```freebasic
+' This will print the name of the current thread.
+print Thread.currentThread().getName()
+```
+
 ## Thread.pause()
 ```freebasic
 static sub Thread.pause(ms as Long)
