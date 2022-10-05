@@ -26,8 +26,6 @@ graph TD;
     Thread2(Thread #2)--> KObject.notify;
 ```
 
-
-
 ## Thread Synchronization Example
 The following example **synchronizes the program's main thread and "My Thread"**. The program's main thread will wait for "My Thread" to finish. This "wait until method" is achieved using the wait() and notify() methods of the **fWaitForThreadToFinish KObject**.
 
