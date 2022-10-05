@@ -22,6 +22,42 @@ function File.exists() as Boolean
 Tests whether the file or directory denoted by this abstract pathname exists. Returns true if and only if the file or directory denoted by this abstract pathname exists.
 @return true if and only if the file denoted by this abstract pathname exists, otherwise return false
 
+## File.canRead
+```freebasic
+function File.canRead() as Boolean
+```
+Tests whether the application can read the file denoted by this abstract pathname.<br>
+@return true if and only if the file specified by this abstract pathname exists and can be read by the application. Otherwise it returns false
+
+## File.canWrite
+```freebasic
+function File.canWrite() as Boolean
+```
+Tests whether the application can write the file denoted by this abstract pathname.<br>
+@return true if and only if the file system actually contains a file denoted by this abstract pathname and the application is allowed to write to the file.Otherwise it returns false
+
+## File.createNewFile
+```freebasic
+function File.createNewFile() as Boolean
+```
+Atomically creates a new, empty file named by this abstract pathname if and only if a file with this name does not yet exist.  The check for the existence of the file and the creation of the file if it does not exist are a single operation that is atomic with respect to all other filesystem activities that might affect the file.<br>
+@return true if and only the file is created
+
+## File.delete
+```freebasic
+function File.delete() as Boolean
+```
+Deletes the file or directory denoted by this abstract pathname.<br>
+@return true if and only the file is delete
+
+## File.listFiles
+```freebasic
+sub File.listFiles(files() as File)
+```
+Returns an array of Files contained in the directory denoted by this abstract pathname.
+
+
+
 
 # File Examples
 
