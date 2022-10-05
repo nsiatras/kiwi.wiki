@@ -56,6 +56,24 @@ sub File.listFiles(files() as File)
 ```
 Returns an array of Files contained in the directory denoted by this abstract pathname.
 
+## File.setPathName
+```freebasic
+sub File.setPathName(ByVal pathname as String)
+```
+Sets the pathname of this File instance
+
+## File.getPath
+```freebasic
+function File.getPath() as String
+```
+Converts abstract pathname into a pathname string and returns it.
+
+## File.getSize
+```freebasic
+function File.getSize() as LongInt
+```
+Returns the size of a file (in bytes). The size may differ from the actual size on the file system due to compression, support for sparse files, or other reasons.
+
 
 
 
