@@ -1,16 +1,58 @@
 A Thread is a thread of execution in a program. Kiwi allows an application to have multiple threads of execution running concurrently on all platforms except DOS.
 
-## Thread Class Methods
-| Method | Description | 
-| ------------- | ------------- |
-| Thread.**start()** | Causes this thread to begin execution |
-| Thread.**pause**(ms as Long) | Causes the currently executing thread to sleep (temporarily cease execution) for the specified number of milliseconds, subject to the precision and accuracy of system timers and schedulers. The thread does not lose ownership of any monitors. |
-| Thread.**run()** | If this thread was constructed using a separate Runnable run object, then that Runnable object's run method is called otherwise, this method does nothing and returns. |
-| Thread.**isAlive()** | Returns true if this thread is alive otherwise false. A thread is alive if it has been started and has not yet died. |
-| Thread.**getName()** | Return the Thread's name |
-| Thread.**setName**(newName as String) | Changes the name of this thread to be equal to the argument "newName". |
+# Thread 
 
-## Thread Examples
+## Thread.start()
+```freebasic
+Sub Thread.start()
+```
+Causes this thread to begin execution
+
+## Thread.run()
+```freebasic
+Sub Thread.run()
+```
+If this thread was constructed using a separate Runnable run object, then that Runnable object's run method is called otherwise, this method does nothing and returns.
+
+## Thread.getName()
+```freebasic
+function Thread.getName() as String
+```
+Return the Thread's name
+
+## Thread.setName()
+```freebasic
+sub Thread.setName(newName as String) 
+```
+Changes the name of this thread to be equal to the argument "newName".<br>
+@param newName is the new name for this thread.
+
+## Thread.isAlive()
+```freebasic
+function Thread.isAlive() as Boolean
+```
+Returns true if this thread is alive otherwise false. A thread is alive if it has been started and has not yet died.<br>
+@return true if this thread is alive otherwise false.
+
+## Thread.getThreadLock()
+```freebasic
+function Thread.getThreadLock() as Any PTR
+```
+Returns the ThreadLock of this thread. This method is mainly used from Thread.sleep method
+
+## Thread.currentThread()
+```freebasic
+static function Thread.currentThread() byref as Thread
+```
+Returns the current thread instance
+
+## Thread.pause()
+```freebasic
+static sub Thread.pause(ms as Long)
+```
+Returns the ThreadLock of this thread. This meCauses the currently executing thread to sleep (temporarily cease execution) for the specified number of milliseconds, subject to the precision and accuracy of system timers and schedulers. The thread does not lose ownership of any monitors. '/hod is mainly used from Thread.sleep method
+
+# Thread Examples
 
 ### Example - Simple Thread Start
 The following example code starts a thread and keeps the program running until the thread finishes.<br>
