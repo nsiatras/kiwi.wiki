@@ -1,19 +1,37 @@
+# BufferedReader
 BufferedReader reads text from a character-input stream, buffering characters so as to provide for the efficient reading of characters, arrays, and lines.
 
 CAUTION: **Although the following code example explains how to read a Unicode file, BufferedReader does not currently support Unicode text files.**
 
-## BufferedReader Class Methods
+## BufferedReader.OpenStream() 
+```freebasic
+function BufferedReader.OpenStream() as Boolean
+```
+Opens the Input Stream<br>
+@return true if file exists and can be read
 
-| Method | Description | 
-| ------------- | ------------- |
-| FileReader.**OpenStream()**| Opens a file Input Stream and returns true if file exists and can be read |
-| FileReader.**CloseStream()**| Closes the file Input Stream |
-| FileReader.**hasNextLine()**| Returns true if this BufferedReader has a next line to read.|
-| FileReader.**readLine()**|Reads a line of text.  A line is considered to be terminated by any one of a line feed ('\n'), a carriage return ('\r'), a carriage return followed immediately by a line feed, or by reaching the end-of-file (EOF).|
+## BufferedReader.CloseStream() 
+```freebasic
+function BufferedReader.OpenStream() as Boolean
+```
+Closes the Input Stream
 
-## BufferedReader Examples
+## BufferedReader.hasNextLine() 
+```freebasic
+function BufferedReader.hasNextLine() as Boolean
+```
+Returns true if this BufferedReader has a next line.
 
-### Example - Read a File line-by-line
+## BufferedReader.readLine()
+```freebasic
+function BufferedReader.readLine() as String
+```
+Reads a line of text.  A line is considered to be terminated by any one of a line feed ('\n'), a carriage return ('\r'), a carriage return followed immediately by a line feed, or by reaching the end-of-file (EOF).
+
+
+# BufferedReader Examples
+
+## Example - Read a File line-by-line
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi" ' Include Kiwi's IO package
