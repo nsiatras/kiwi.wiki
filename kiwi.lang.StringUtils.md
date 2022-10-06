@@ -22,6 +22,15 @@ for i as Integer = 0 to ubound(fSplitParts)
 next
 ```
 
+**OutPut:**
+```
+Part no.0 = Welcome
+Part no.1 = to
+Part no.2 = Free
+Part no.3 = Basic
+Part no.4 = !
+```
+
 ## StringUtils.Join
 ```freebasic 
 Function StringUtils.Join(stringArray() As Const String, Byref delimiter As String) As String
@@ -38,5 +47,10 @@ stringArray(1) = "to"
 stringArray(2) = "FreeBasic !"
 
 ' Join the array and print it on screen
-print StringUtils.Join(stringArray(),",") ' This will output "Welcome,to,FreeBasic !"
+print StringUtils.Join(stringArray(),",") 
+```
+
+**Output:**
+```
+Welcome,to,FreeBasic !
 ```
