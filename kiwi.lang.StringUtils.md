@@ -4,9 +4,9 @@ StringUtils type contains methods for performing basic String functions.
 ```freebasic 
 Sub StringUtils.Split(byref stringToSplit as const String, byref delimeter as const String, result() as String)
 ```
-**Description:** Splits the textToSplit string into multiple Strings, given the delimiter that separates them and adds them to the result array.
+Splits the textToSplit string into multiple Strings, given the delimiter that separates them and adds them to the result array.
 
-**Example Code:**
+**Example:**
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
@@ -26,9 +26,9 @@ next
 ```freebasic 
 Function StringUtils.Join(stringArray() As Const String, Byref delimiter As String) As String
 ```
-**Description:**  Returns a new String composed of copies of the stringArray() elements joined together with a copy of the specified delimiter.
+Returns a new String composed of copies of the stringArray() elements joined together with a copy of the specified delimiter.
 
-**Example Code:**
+**Example:**
 ```freebasic
 #include once "kiwi\kiwi.bi"
 
