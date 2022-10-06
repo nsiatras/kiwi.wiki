@@ -22,7 +22,7 @@ for i as Integer = 0 to ubound(fSplitParts)
 next
 ```
 
-**OutPut:**
+**Output:**
 ```
 Part no.0 = Welcome
 Part no.1 = to
