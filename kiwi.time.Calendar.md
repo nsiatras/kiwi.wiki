@@ -16,7 +16,7 @@ Dim myCalendar as Calendar = Calendar()
 print myCalendar.getTime().toString()
 ```
 **Output:**<br>
-The following output is an example. 
+The following output is an example and will not be the same when you run the example code.
 ```
 Sat Oct 08 2022 21:48:08 UTC +2
 ```
@@ -32,6 +32,24 @@ Returns this Calendar's current time value in milliseconds.
 function Calendar.createTime(timeInUTCMillis as LongInt) as DateTime
 ```
 Creates and return's a DateTime object according to the given time in milliseconds elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC) and the Calendar's TimeZone.
+
+**Example:**<br>
+The following example will create a DateTime object from the [System.currentTimeMillis()](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.System#systemcurrenttimemillis) value
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\time.bi" 
+
+Dim myCalendar as Calendar = Calendar()
+
+Dim currentDateTime as DateTime = myCalendar.createTime(System.currentTimeMillis())
+print currentDateTime.toString()
+```
+
+**Output:**<br>
+The following output is an example and will not be the same when you run the example code.
+```
+Sat Oct 08 2022 21:52:32 UTC +2
+```
 
 ## Calendar.createTime()
 ```freebasic
