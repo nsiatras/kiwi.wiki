@@ -44,3 +44,26 @@ Yemen, YE, YEM
 Zambia, ZM, ZMB
 Zimbabwe, ZW, ZWE
 ```
+
+## Locale.getCountry()
+```freebasic
+static function Locale.getCountry(iso as String) as ISOCountry
+```
+Returns the ISO Country with the give ISO 3166 code
+
+**Example:**
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\locale.bi" ' Include Kiwi Locale package
+
+Dim country as ISOCountry = Locale.getCountry("US")
+print "Country Name:        " & country.getName()
+print "3166 ISO Code:       " & country.getISOCode()
+print "3 letter ISO Code:   " &country.getISO3Code()
+```
+**Output:**
+```
+Country Name:        United States
+3166 ISO Code:       US
+3 letter ISO Code:   USA
+```
