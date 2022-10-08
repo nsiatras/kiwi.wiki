@@ -7,7 +7,7 @@ constructor(pattern as String)
 Constructs a SimpleDateFormat using the given pattern
 
 **Parameters:**<br>
-@param **pattern** the pattern describing the date and time format
+@param **pattern** is the pattern describing the date and time format
 
 ## SimpleDateFormat.formatDateTime()
 ```freebasic
@@ -16,7 +16,7 @@ function formatDateTime(dt as DateTime) as String
 Formats a DateTime into a date-time string.
 
 **Parameters:**<br>
-@param **dt** the DateTime value to be formatted into a date-time string.<br>
+@param **dt** is the DateTime value to be formatted into a date-time string.<br>
 
 **Example:**<br>
 ```freebasic
