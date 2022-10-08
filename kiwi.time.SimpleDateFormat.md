@@ -1,6 +1,6 @@
 SimpleDateFormat is a concrete class for formatting and parsing dates in a locale-sensitive manner. It allows for formatting DateTime to text, parsing text to DateTime, and normalization.
 
-## SimpleDateFormat.formattDateTime()
+## SimpleDateFormat.formatDateTime()
 ```freebasic
 function formatDateTime(dt as DateTime) as String
 ```
