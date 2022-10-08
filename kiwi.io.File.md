@@ -79,7 +79,7 @@ Returns the size of a file (in bytes). The size may differ from the actual size 
 
 # File Examples
 
-## Simple File Declaration
+### Simple File Declaration
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -91,7 +91,7 @@ Dim myFile as File = File("C:\Users\nsiat\Desktop\Test.txt")
 print "File exists: " & myFile.exists()
 ```
 
-## Create a new File
+### Create a new File
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -107,7 +107,7 @@ else
 end if
 ```
 
-## Delete a File
+### Delete a File
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -127,7 +127,7 @@ else
 end if
 ```
 
-## Check if Path leads to a File or a Directory
+### Check if Path leads to a File or a Directory
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
@@ -146,7 +146,7 @@ if myFile.isDirectory() then
 end if
 ```
 
-## List Files inside a directory
+### List Files inside a directory
 ```freebasic
 #include once "kiwi\kiwi.bi"
 #include once "kiwi\io.bi"
