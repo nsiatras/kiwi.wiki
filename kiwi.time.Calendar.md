@@ -117,7 +117,7 @@ Dim timeInLondon as DateTime = londonCalendar.getTime()
 print "Date Time in Berlin/Germany is    " & timeInLondon.toString()
 ```
 
-### Example- Convert UTC timestamp to DateTime for different TimeZones
+### Example - Convert UTC timestamp to DateTime for different TimeZones
 The following code example initializes calendars for different time zones and converts a UTC Timestamp to their Time Zone.
 
 ```freebasic
