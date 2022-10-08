@@ -54,7 +54,7 @@ print Thread.currentThread().getName()
 ```freebasic
 static sub Thread.pause(ms as Long)
 ```
-Returns the ThreadLock of this thread. This meCauses the currently executing thread to sleep (temporarily cease execution) for the specified number of milliseconds, subject to the precision and accuracy of system timers and schedulers. The thread does not lose ownership of any monitors. '/hod is mainly used from Thread.sleep method
+Causes the currently executing thread to sleep (temporarily cease execution) for the specified number of milliseconds, subject to the precision and accuracy of system timers and schedulers. The thread does not lose ownership of any monitors.
 
 # Thread Examples
 
