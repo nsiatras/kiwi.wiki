@@ -6,6 +6,21 @@ function getTime() as DateTime
 ```
 Returns a Date object representing this Calendar's current time value.
 
+**Example:**<br>
+This example will print the system's current time
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\time.bi" 
+
+Dim myCalendar as Calendar = Calendar()
+print myCalendar.getTime().toString()
+```
+**Output:**<br>
+The following output is an example. 
+```
+Sat Oct 08 2022 21:48:08 UTC +2
+```
+
 ## Calendar.getTimeInMillis()
 ```freebasic
 function Calendar.getTimeInMillis() as LongInt
