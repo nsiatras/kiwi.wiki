@@ -2,7 +2,7 @@ Until now locale is a static object that holds information for ISO countries. In
 
 ## Locale.getISOCountries()
 ```freebasic
-function Locale.getISOCountries() byref as ArrayList(ISOCountry)
+static function Locale.getISOCountries() byref as ArrayList(ISOCountry)
 ```
 Returns an ArrayList with all ISO countries
 
