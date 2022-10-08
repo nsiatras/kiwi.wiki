@@ -1,11 +1,46 @@
 The Calendar object provides methods for converting between a specific instant in time and a set of fields calendar fields such as YEAR, MONTH, DAY_OF_MONTH, HOUR, and so on, and for manipulating the calendar fields, such as getting the date of the next week. An instant in time can be represented by a millisecond value that is an offset from midnight (00:00:00) January 1, 1970 00:00:00.000 Coordinated Universal Time (UTC)
 
-## Calendar Class Methods
-| Method | Description | 
-| ------------- | ------------- |
-|Calendar.**getTime()**| Returns a Date object representing this Calendar's current time value .|
-|Calendar.**getTimeInMillis()**| Returns this Calendar's current time value in milliseconds.|
-|Calendar.**createTime**(timeInUTCMillis as LongInt)| Creates and return's a DateTime object according to the given time in milliseconds elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC) and the Calendar's TimeZone.|
+## Calendar.getTime()
+```freebasic
+function getTime() as DateTime
+```
+Returns a Date object representing this Calendar's current time value.
+
+## Calendar.getTimeInMillis()
+```freebasic
+function Calendar.getTimeInMillis() as LongInt
+```
+Returns this Calendar's current time value in milliseconds.
+
+## Calendar.createTime()
+```freebasic
+function Calendar.createTime(timeInUTCMillis as LongInt) as DateTime
+```
+Creates and return's a DateTime object according to the given time in milliseconds elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC) and the Calendar's TimeZone.
+
+## Calendar.createTime()
+```freebasic
+function Calendar.createTime(dYear as Integer, dMonth as Integer, dDay as Integer, dHour as Integer, dMinute as Integer, dSecond as Integer) as DateTime
+```
+Creates and return's a DateTime object according to the given year, month, day, hour, minute and seconds
+
+**Example:**
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\time.bi" 
+
+' Initialize a Calendar using the UTC+2 TimeZone
+Dim myCalendar as Calendar = Calendar(+2)
+
+' Create a new DateTime
+Dim dt as DateTime = myCalendar.createTime(1940, 10, 28, 05, 15, 00)
+print dt.toString()
+```
+
+**Output:**
+```
+Mon Oct 28 1940 05:15:00 UTC +2
+```
 
 ## Calendar Examples
 The following simple examples will try to explain the use of Kiwi's Calendar object.
