@@ -1,1 +1,1 @@
-Locale
+Until now locale is a static object that holds information for ISO countries. In future it will be used for user defined locales.
