@@ -1,6 +1,8 @@
-## [Function] System.currentTimeMillis()
-**Return Type:** [LongInt](https://documentation.help/FreeBASIC/LongInt.html)<br>
-**Description:** Returns the number of **milliseconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
+## System.currentTimeMillis()
+```freebasic
+static function System.currentTimeMillis() as LongInt
+```
+Returns the number of **milliseconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
 
 **Example Code:**
 ```freebasic
@@ -9,9 +11,11 @@
 print System.currentTimeMillis()
 ```
 
-## [Function] System.unixTime()
-**Return Type:** [Long](https://documentation.help/FreeBASIC/KeyPgLong.html)<br>
-**Description:** Returns the number of **seconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
+## System.unixTime()
+```freebasic
+static function System.unixTime() as Long
+```
+Returns the number of **seconds** elapsed since midnight (00:00:00), January 1st, 1970, Coordinated Universal Time (UTC), according to the system clock.
 
 **Example Code:**
 ```freebasic
@@ -20,8 +24,11 @@ print System.currentTimeMillis()
 print System.unixTime()
 ```
 
-## [Function] System.lineSeparator()
-**Return Type:** [String](https://documentation.help/FreeBASIC/KeyPgString.html)<br>
+## System.lineSeparator()
+```freebasic
+static function System.lineSeparator() as String
+```
+
 **Description:** Returns the system-dependent line separator string. On UNIX systems, it returns "\n" on Microsoft Windows systems it returns "\r\n".
 
 **Example Code:**
@@ -31,13 +38,12 @@ print System.unixTime()
 print System.lineSeparator()
 ```
 
-## [Sub] System.arraycopy()<br>
-**Declaration:** 
-```freebasic 
-Sub System.arraycopy (src() As Type, srcPos as Integer, dest() As Type, destPos as Integer, length as Integer)
+## System.arraycopy()
+```freebasic
+static sub System.arraycopy (src() As Type, srcPos as Integer, dest() As Type, destPos as Integer, length as Integer)
 ```
 
-**Description:** Copies an array from the specified source array, beginning at the specified position, to the specified position of the destination array.
+Copies an array from the specified source array, beginning at the specified position, to the specified position of the destination array.
 
 **Parameters:**<br>
 @param **src** is the source array.<br>
