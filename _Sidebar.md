@@ -19,6 +19,7 @@
 * * [wait() & notify() methods](https://github.com/nsiatras/kiwi/wiki/kiwi.lang.Thread-wait()-and-notify()-Methods-in-Kiwi)
 
 ### Kiwi.locale
+* [Locale](https://github.com/nsiatras/kiwi/wiki/kiwi.locale.Locale)
 * [ISOCountry](https://github.com/nsiatras/kiwi/wiki/kiwi.locale.ISOCountry)
 
 ### Kiwi.time
