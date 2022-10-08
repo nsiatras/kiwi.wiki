@@ -1,4 +1,3 @@
-# File
 The File class is an abstract representation of file and directory pathnames. Kiwi's File type can be found under **kiwi/io/File.bi** path
 
 ## File.isFile
