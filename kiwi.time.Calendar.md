@@ -75,7 +75,7 @@ print dt.toString()
 Mon Oct 28 1940 05:15:00 UTC +2
 ```
 
-## Calendar Examples
+# Calendar Examples
 The following simple examples will try to explain the use of Kiwi's Calendar object.
 
 ### Example - Get System's Current Date Time using a Calendar
