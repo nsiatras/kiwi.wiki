@@ -25,8 +25,9 @@ The following example code creates a list with 248 countries ISO information and
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
-#include once "kiwi\locale.bi"
+#include once "kiwi\locale.bi" ' Include Kiwi Locale package
 
+' Always use byref to read Locale.getISOCountries()
 Dim byref isoCountries as ArrayList(ISOCountry) = Locale.getISOCountries()
 
 for i as Integer = 0 to isoCountries.size() - 1
