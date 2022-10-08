@@ -18,3 +18,47 @@ Returns the 2-letter country code defined in ISO 3166.
 function ISOCountry.getISO3Code() as String
 ```
 Returns a three-letter abbreviation for this locale's country.
+
+# ISOCountry Examples
+### Get a list of all ISO countries
+The following example code creates a list with 248 countries ISO information and prints them to the console.
+
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\locale.bi"
+
+Dim byref isoCountries as ArrayList(ISOCountry) = Locale.getISOCountries()
+
+for i as Integer = 0 to isoCountries.size() - 1
+	print isoCountries.get(i).getName() & ", " & isoCountries.get(i).getISOCode()& ", " & isoCountries.get(i).getISO3Code()
+next
+```
+
+**Output:**
+```
+Afghanistan, AF, AFG
+Aland Islands, AX, ALA
+Albania, AL, ALB
+Algeria, DZ, DZA
+American Samoa, AS, ASM
+...
+...
+...
+Ukraine, UA, UKR
+United Arab Emirates, AE, ARE
+United Kingdom, GB, GBR
+United States, US, USA
+Uruguay, UY, URY
+Uzbekistan, UZ, UZB
+Vanuatu, VU, VUT
+Vatican City, VA, VAT
+Venezuela, VE, VEN
+Vietnam, VN, VNM
+Wallis & Futuna, WF, WLF
+Western Sahara, EH, ESH
+Yemen, YE, YEM
+Zambia, ZM, ZMB
+Zimbabwe, ZW, ZWE
+```
+
+
