@@ -1,4 +1,3 @@
-# ISOCountry
 ISOCountry holds country information such as Name and ISO 3166 code.
 
 ## ISOCountry.getName() 
