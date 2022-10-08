@@ -1,4 +1,4 @@
-The ISOCountry object holds country information such as Name and ISO 3166 code for a specific country. Kiwi features a list with all 248 ISO countries.
+The ISOCountry object holds country information such as Name and ISO 3166 code for a specific country. Kiwi features a list with all 248 ISO countries that can be found at Locale.getISOCountries()
 
 ## ISOCountry.getName() 
 ```freebasic
