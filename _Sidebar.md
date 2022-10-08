@@ -25,6 +25,7 @@
 ### Kiwi.time
 * [DateTime](https://github.com/nsiatras/kiwi/wiki/kiwi.time.DateTime)
 * [Calendar](https://github.com/nsiatras/kiwi/wiki/kiwi.time.Calendar)
+* [SimpleDateFormat](https://github.com/nsiatras/kiwi/wiki/kiwi.time.SimpleDateFormat)
 
 ### Kiwi.util
 * [ArrayList](https://github.com/nsiatras/kiwi/wiki/kiwi.util.ArrayList)
