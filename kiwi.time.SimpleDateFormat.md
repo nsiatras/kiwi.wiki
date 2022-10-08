@@ -8,7 +8,6 @@ Formats a DateTime into a date-time string.
 
 **Parameters:**<br>
 @param dt the DateTime value to be formatted into a date-time string.<br>
-@return the formatted date-time string.
 
 **Example:**<br>
 ```freebasic
