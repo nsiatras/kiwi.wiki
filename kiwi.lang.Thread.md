@@ -130,7 +130,7 @@ Sub Thread1_Process.run()
 	while (fKeepRunning)
 		Dim dtNow as DateTime = cal.getTime()
 		print "Time at thread " & Thread.currentThread().getName() & " is " & dtNow.toString()
-		Thread.pause(1000)
+		Thread.pause(5000)
 	wend
 	print "Thread 1 Finished" ' This prints after fKeepRunning turns to false
 	
@@ -154,5 +154,6 @@ fKeepRunning = false
 
 ' Wait for thread 1 to exit
 print "Waiting for thread to finish..."
+thread1.interrupt() ' Interrupt the thread
 fWaitForThreadToFinish.wait()
 ```
