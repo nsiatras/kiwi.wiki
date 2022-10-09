@@ -113,7 +113,8 @@ Dim Shared fWaitForThreadToStart as KObject
 Dim Shared fWaitForThreadToFinish as KObject
 Dim tmpStr as String
 
-print "Press Enter to exit"
+print "This program displays time every 5seconds"
+print "Press Enter to interrupt the thread and exit"
 print ""
 
 ' Declare a new Runnable Object. A threads needs a Runnable
