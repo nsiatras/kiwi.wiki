@@ -6,6 +6,13 @@ Sub Thread.start()
 ```
 Causes this thread to begin execution
 
+## Thread.interrupt()
+```freebasic
+Sub Thread.start()
+```
+Interrupts this thread.<br>
+If this thread is blocked in an invocation of the Thread.Pause, KObject.wait() or KObject.wait(LongInt) methods then this method will resume the thread.
+
 ## Thread.run()
 ```freebasic
 Sub Thread.run()
