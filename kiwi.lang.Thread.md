@@ -102,7 +102,7 @@ wend
 
 ### Example - Simple Thread Showing Time
 
-The following example code creates a new Thread that prints Date and Time every 1000ms. The program waits for the user to press any key in order to terminate the thread.
+The following example code creates a new Thread that prints Date and Time every 5000ms. The program waits for the user to press any key in order to terminate the thread.
 
 ```freebasic
 #include once "kiwi\kiwi.bi"
