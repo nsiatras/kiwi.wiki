@@ -19,6 +19,15 @@ sub KObject.wait()
 ```
 Causes the current thread to wait until it is awakened, typically by being notified or interrupted.
 
+## KObject.wait(milliseconds)
+```freebasic
+sub KObject.wait(timeoutMillis as LongInt)
+```
+Causes the current thread to wait until it is awakened, typically by being notified or interrupted, or until a certain amount of real time has elapsed.
+
+**Parameters:**<br>
+@param **timeoutMillis** is the maximum time to wait, in milliseconds
+
 ## KObject.notify()
 ```freebasic
 sub KObject.notify()
