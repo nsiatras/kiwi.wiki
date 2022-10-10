@@ -58,9 +58,9 @@ if reader.OpenStream() = true then
 
     Dim byteRead as Integer = reader.read()
     while (byteRead > - 1)
-		byteCounter += 1 
-		fileData(byteCounter) = CAST(Byte, byteRead)
-		byteRead = reader.read()
+	byteCounter += 1 
+	fileData(byteCounter) = CAST(Byte, byteRead)
+	byteRead = reader.read()
     wend
     
     ' Close the Stream
@@ -69,5 +69,5 @@ if reader.OpenStream() = true then
     print "Total bytes read: " & byteCounter
 else
     print "Unable to open the file!"
-end if 
+end if  
 ```
