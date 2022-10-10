@@ -31,9 +31,9 @@ Dim As UByte dataArray()
 
 ' Ask FileInputStream to push all file bytes into dataArray() 
 if reader.readAllBytes(dataArray()) then
-	print "Total bytes read: " & ubound(dataArray)+1
+    print "Total bytes read: " & ubound(dataArray)+1
 else
-	print "Unable to open the file!"
+    print "Unable to open the file!"
 end if
 ```
 
