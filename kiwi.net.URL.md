@@ -7,6 +7,20 @@ function URL.getHost() as String
 Get the host part of this URL.
 @return  the authority part of this {@code URL}
 
+**Example Code:**
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\net.bi" 
+
+Dim address as URL = URL("https://freebasic.net/wiki/DocToc")
+print "Host:" & address.getHost()
+```
+
+**Output:**
+```
+freebasic.net
+```
+
 ## URL.getPath()
 ```freebasic
 function URL.getPath() as String
@@ -14,9 +28,37 @@ function URL.getPath() as String
 Gets the path part of this URL.
 @return the path part of this URL, or an empty string if one does not exist
 
+**Example Code:**
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\net.bi" 
+
+Dim address as URL = URL("https://freebasic.net/wiki/DocToc")
+print "Path:" & address.getPath()
+```
+
+**Output:**
+```
+/wiki/DocToc
+```
+
 ## URL.getProtocol()
 ```freebasic
 function URL.getProtocol() as String
 ```
 Gets the protocol name of this URL.
 @return the protocol of this URL.
+
+**Example Code:**
+```freebasic
+#include once "kiwi\kiwi.bi"
+#include once "kiwi\net.bi" 
+
+Dim address as URL = URL("https://freebasic.net/wiki/DocToc")
+print "Protocol:" & address.getProtocol()
+```
+
+**Output:**
+```
+https
+```
