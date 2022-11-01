@@ -4,8 +4,8 @@ The URL class represents a Uniform Resource Locator, a pointer to a "resource" o
 ```freebasic
 function URL.getHost() as String
 ```
-Get the host part of this URL.
-@return  the authority part of this {@code URL}
+Get the host part of this URL.<br>
+@return  the authority part of this URL
 
 **Example Code:**
 ```freebasic
@@ -25,7 +25,7 @@ freebasic.net
 ```freebasic
 function URL.getPath() as String
 ```
-Gets the path part of this URL.
+Gets the path part of this URL.<br>
 @return the path part of this URL, or an empty string if one does not exist
 
 **Example Code:**
@@ -46,7 +46,7 @@ print "Path:" & address.getPath()
 ```freebasic
 function URL.getProtocol() as String
 ```
-Gets the protocol name of this URL.
+Gets the protocol name of this URL.<br>
 @return the protocol of this URL.
 
 **Example Code:**
